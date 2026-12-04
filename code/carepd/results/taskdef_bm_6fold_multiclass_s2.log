@@ -1,0 +1,1 @@
+RESULT BMCLab 6fold multiclass seed2 ep50 | window F1=0.5781 acc=0.5793 k=0.3674 | subject F1=0.5648 acc=0.5652 k=0.3429

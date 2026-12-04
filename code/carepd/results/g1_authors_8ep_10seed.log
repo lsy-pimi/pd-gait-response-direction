@@ -1,0 +1,108 @@
+
+===== seed 0 =====
+window     n= 5872 acc=0.5819 macroF1=0.5819 weightedF1=0.5637 QWK=0.5173 macroF1(0-2)=0.4276
+           per-class F1: c0=0.673(n=1589) c1=0.585(n=2267) c2=0.441(n=1879) c3=0.629(n=137)
+walk_mid   n=  448 acc=0.6071 macroF1=0.5636 weightedF1=0.5857 QWK=0.5766 macroF1(0-2)=0.5461
+           per-class F1: c0=0.752(n=174) c1=0.540(n=177) c2=0.331(n=84) c3=0.632(n=13)
+walk_vote  n=  448 acc=0.6652 macroF1=0.5975 weightedF1=0.6379 QWK=0.6339 macroF1(0-2)=0.5922
+           per-class F1: c0=0.792(n=174) c1=0.630(n=177) c2=0.336(n=84) c3=0.632(n=13)
+walk_mean  n=  448 acc=0.6674 macroF1=0.6012 weightedF1=0.6427 QWK=0.6308 macroF1(0-2)=0.5971
+           per-class F1: c0=0.794(n=174) c1=0.638(n=177) c2=0.342(n=84) c3=0.632(n=13)
+
+===== seed 1 =====
+window     n= 5872 acc=0.5698 macroF1=0.5632 weightedF1=0.5671 QWK=0.5773 macroF1(0-2)=0.4296
+           per-class F1: c0=0.619(n=1589) c1=0.575(n=2267) c2=0.515(n=1879) c3=0.544(n=137)
+walk_mid   n=  448 acc=0.5737 macroF1=0.5517 weightedF1=0.5725 QWK=0.6183 macroF1(0-2)=0.4100
+           per-class F1: c0=0.681(n=174) c1=0.551(n=177) c2=0.392(n=84) c3=0.583(n=13)
+walk_vote  n=  448 acc=0.5960 macroF1=0.5794 weightedF1=0.5901 QWK=0.6147 macroF1(0-2)=0.4170
+           per-class F1: c0=0.689(n=174) c1=0.592(n=177) c2=0.370(n=84) c3=0.667(n=13)
+walk_mean  n=  448 acc=0.6027 macroF1=0.5817 weightedF1=0.5951 QWK=0.6197 macroF1(0-2)=0.4194
+           per-class F1: c0=0.699(n=174) c1=0.598(n=177) c2=0.364(n=84) c3=0.667(n=13)
+
+===== seed 2 =====
+window     n= 5872 acc=0.5809 macroF1=0.5866 weightedF1=0.5810 QWK=0.5739 macroF1(0-2)=0.4417
+           per-class F1: c0=0.634(n=1589) c1=0.554(n=2267) c2=0.568(n=1879) c3=0.590(n=137)
+walk_mid   n=  448 acc=0.5848 macroF1=0.5741 weightedF1=0.5855 QWK=0.6215 macroF1(0-2)=0.4190
+           per-class F1: c0=0.706(n=174) c1=0.549(n=177) c2=0.405(n=84) c3=0.636(n=13)
+walk_vote  n=  448 acc=0.6183 macroF1=0.6098 weightedF1=0.6188 QWK=0.6597 macroF1(0-2)=0.4477
+           per-class F1: c0=0.731(n=174) c1=0.579(n=177) c2=0.463(n=84) c3=0.667(n=13)
+walk_mean  n=  448 acc=0.6049 macroF1=0.6024 weightedF1=0.6065 QWK=0.6502 macroF1(0-2)=0.4402
+           per-class F1: c0=0.714(n=174) c1=0.563(n=177) c2=0.466(n=84) c3=0.667(n=13)
+
+===== seed 3 =====
+window     n= 5872 acc=0.5513 macroF1=0.5899 weightedF1=0.5475 QWK=0.5101 macroF1(0-2)=0.4086
+           per-class F1: c0=0.561(n=1589) c1=0.566(n=2267) c2=0.501(n=1879) c3=0.732(n=137)
+walk_mid   n=  448 acc=0.5491 macroF1=0.5904 weightedF1=0.5495 QWK=0.5954 macroF1(0-2)=0.5180
+           per-class F1: c0=0.645(n=174) c1=0.515(n=177) c2=0.384(n=84) c3=0.818(n=13)
+walk_vote  n=  448 acc=0.5670 macroF1=0.5850 weightedF1=0.5607 QWK=0.5851 macroF1(0-2)=0.3921
+           per-class F1: c0=0.642(n=174) c1=0.564(n=177) c2=0.351(n=84) c3=0.783(n=13)
+walk_mean  n=  448 acc=0.5759 macroF1=0.5982 weightedF1=0.5727 QWK=0.6048 macroF1(0-2)=0.4055
+           per-class F1: c0=0.652(n=174) c1=0.564(n=177) c2=0.394(n=84) c3=0.783(n=13)
+
+===== seed 4 =====
+window     n= 5872 acc=0.5579 macroF1=0.5537 weightedF1=0.5573 QWK=0.5142 macroF1(0-2)=0.4237
+           per-class F1: c0=0.594(n=1589) c1=0.539(n=2267) c2=0.550(n=1879) c3=0.532(n=137)
+walk_mid   n=  448 acc=0.5290 macroF1=0.5086 weightedF1=0.5292 QWK=0.5680 macroF1(0-2)=0.3820
+           per-class F1: c0=0.667(n=174) c1=0.465(n=177) c2=0.381(n=84) c3=0.522(n=13)
+walk_vote  n=  448 acc=0.5826 macroF1=0.5600 weightedF1=0.5802 QWK=0.5891 macroF1(0-2)=0.4142
+           per-class F1: c0=0.712(n=174) c1=0.541(n=177) c2=0.387(n=84) c3=0.600(n=13)
+walk_mean  n=  448 acc=0.5670 macroF1=0.5508 weightedF1=0.5669 QWK=0.5725 macroF1(0-2)=0.4050
+           per-class F1: c0=0.688(n=174) c1=0.533(n=177) c2=0.382(n=84) c3=0.600(n=13)
+
+===== seed 5 =====
+window     n= 5872 acc=0.5654 macroF1=0.5530 weightedF1=0.5550 QWK=0.6123 macroF1(0-2)=0.4275
+           per-class F1: c0=0.706(n=1589) c1=0.495(n=2267) c2=0.503(n=1879) c3=0.508(n=137)
+walk_mid   n=  448 acc=0.6116 macroF1=0.6034 weightedF1=0.6013 QWK=0.6728 macroF1(0-2)=0.4328
+           per-class F1: c0=0.774(n=174) c1=0.498(n=177) c2=0.446(n=84) c3=0.696(n=13)
+walk_vote  n=  448 acc=0.6429 macroF1=0.6348 weightedF1=0.6327 QWK=0.6911 macroF1(0-2)=0.4500
+           per-class F1: c0=0.800(n=174) c1=0.553(n=177) c2=0.436(n=84) c3=0.750(n=13)
+walk_mean  n=  448 acc=0.6652 macroF1=0.6528 weightedF1=0.6546 QWK=0.7190 macroF1(0-2)=0.4681
+           per-class F1: c0=0.822(n=174) c1=0.572(n=177) c2=0.467(n=84) c3=0.750(n=13)
+
+===== seed 6 =====
+window     n= 5872 acc=0.5785 macroF1=0.5568 weightedF1=0.5646 QWK=0.5799 macroF1(0-2)=0.4279
+           per-class F1: c0=0.675(n=1589) c1=0.585(n=2267) c2=0.450(n=1879) c3=0.517(n=137)
+walk_mid   n=  448 acc=0.5804 macroF1=0.5754 weightedF1=0.5629 QWK=0.6007 macroF1(0-2)=0.3885
+           per-class F1: c0=0.708(n=174) c1=0.520(n=177) c2=0.323(n=84) c3=0.750(n=13)
+walk_vote  n=  448 acc=0.6607 macroF1=0.6491 weightedF1=0.6376 QWK=0.6690 macroF1(0-2)=0.4355
+           per-class F1: c0=0.786(n=174) c1=0.620(n=177) c2=0.333(n=84) c3=0.857(n=13)
+walk_mean  n=  448 acc=0.6451 macroF1=0.6410 weightedF1=0.6242 QWK=0.6606 macroF1(0-2)=0.4274
+           per-class F1: c0=0.775(n=174) c1=0.596(n=177) c2=0.336(n=84) c3=0.857(n=13)
+
+===== seed 7 =====
+window     n= 5872 acc=0.5816 macroF1=0.5389 weightedF1=0.5724 QWK=0.5661 macroF1(0-2)=0.4364
+           per-class F1: c0=0.649(n=1589) c1=0.600(n=2267) c2=0.485(n=1879) c3=0.421(n=137)
+walk_mid   n=  448 acc=0.5960 macroF1=0.5398 weightedF1=0.5803 QWK=0.5916 macroF1(0-2)=0.4090
+           per-class F1: c0=0.715(n=174) c1=0.565(n=177) c2=0.341(n=84) c3=0.538(n=13)
+walk_vote  n=  448 acc=0.6339 macroF1=0.5673 weightedF1=0.6141 QWK=0.6247 macroF1(0-2)=0.4253
+           per-class F1: c0=0.756(n=174) c1=0.623(n=177) c2=0.308(n=84) c3=0.583(n=13)
+walk_mean  n=  448 acc=0.6317 macroF1=0.5687 weightedF1=0.6133 QWK=0.6176 macroF1(0-2)=0.4267
+           per-class F1: c0=0.747(n=174) c1=0.623(n=177) c2=0.322(n=84) c3=0.583(n=13)
+
+===== seed 8 =====
+window     n= 5872 acc=0.5484 macroF1=0.5792 weightedF1=0.5489 QWK=0.5764 macroF1(0-2)=0.4130
+           per-class F1: c0=0.561(n=1589) c1=0.509(n=2267) c2=0.578(n=1879) c3=0.669(n=137)
+walk_mid   n=  448 acc=0.5357 macroF1=0.5654 weightedF1=0.5401 QWK=0.6206 macroF1(0-2)=0.3950
+           per-class F1: c0=0.625(n=174) c1=0.481(n=177) c2=0.466(n=84) c3=0.690(n=13)
+walk_vote  n=  448 acc=0.5469 macroF1=0.5941 weightedF1=0.5507 QWK=0.6017 macroF1(0-2)=0.3962
+           per-class F1: c0=0.625(n=174) c1=0.513(n=177) c2=0.439(n=84) c3=0.800(n=13)
+walk_mean  n=  448 acc=0.5312 macroF1=0.6049 weightedF1=0.5364 QWK=0.5956 macroF1(0-2)=0.3862
+           per-class F1: c0=0.600(n=174) c1=0.490(n=177) c2=0.450(n=84) c3=0.880(n=13)
+
+===== seed 9 =====
+window     n= 5872 acc=0.5637 macroF1=0.5386 weightedF1=0.5644 QWK=0.6377 macroF1(0-2)=0.4295
+           per-class F1: c0=0.653(n=1589) c1=0.557(n=2267) c2=0.508(n=1879) c3=0.437(n=137)
+walk_mid   n=  448 acc=0.5714 macroF1=0.5590 weightedF1=0.5638 QWK=0.6128 macroF1(0-2)=0.4042
+           per-class F1: c0=0.694(n=174) c1=0.497(n=177) c2=0.426(n=84) c3=0.619(n=13)
+walk_vote  n=  448 acc=0.5871 macroF1=0.6067 weightedF1=0.5794 QWK=0.6509 macroF1(0-2)=0.3971
+           per-class F1: c0=0.710(n=174) c1=0.552(n=177) c2=0.326(n=84) c3=0.839(n=13)
+walk_mean  n=  448 acc=0.5938 macroF1=0.6144 weightedF1=0.5874 QWK=0.6604 macroF1(0-2)=0.4047
+           per-class F1: c0=0.722(n=174) c1=0.552(n=177) c2=0.345(n=84) c3=0.839(n=13)
+
+===== 汇总（多种子均值 ± SD，括号内为 min–max）=====
+window     macroF1=0.5642±0.0181 (0.539–0.590)  weightedF1=0.5622  acc=0.5679  QWK=0.567  c3F1=0.558
+walk_mid   macroF1=0.5631±0.0251 (0.509–0.603)  weightedF1=0.5671  acc=0.5739  QWK=0.608  c3F1=0.648
+walk_vote  macroF1=0.5984±0.0266 (0.560–0.649)  weightedF1=0.6002  acc=0.6100  QWK=0.632  c3F1=0.718
+walk_mean  macroF1=0.6016±0.0290 (0.551–0.653)  weightedF1=0.6000  acc=0.6085  QWK=0.633  c3F1=0.726
+
+saved <repo>\code\carepd\results\g1_authors_check.json

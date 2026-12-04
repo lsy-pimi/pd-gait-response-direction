@@ -1,0 +1,36 @@
+训练窗口 3771
+ep 1/100 denoiser eps-MSE 0.9194
+ep 10/100 denoiser eps-MSE 0.1706
+ep 20/100 denoiser eps-MSE 0.1294
+ep 30/100 denoiser eps-MSE 0.1125
+ep 40/100 denoiser eps-MSE 0.1012
+ep 50/100 denoiser eps-MSE 0.0943
+ep 60/100 denoiser eps-MSE 0.0866
+ep 70/100 denoiser eps-MSE 0.0811
+ep 80/100 denoiser eps-MSE 0.0769
+ep 90/100 denoiser eps-MSE 0.0741
+ep 100/100 denoiser eps-MSE 0.0665
+分桶 ε-MSE: {100: 0.1173, 300: 0.0651, 500: 0.0459, 700: 0.0402, 900: 0.0398}
+独立 med 分类器：真实窗级 Acc 0.995
+编辑池：256 个窗口
+编辑样本检查: std 1.723±0.327, 有限值比例 1.0000（真实训练窗 std≈1）
+自分类一致性（独立分类器）：编辑 OFF 判 OFF 0.762，编辑 ON 判 ON 0.367，均值 0.564
+
+逐特征方向对比（真实 OFF−ON vs 编辑 OFF−ON，std 尺度）
+  cadence        real=-0.113 gen=-0.088 一致
+  step_len_mean  real=-0.248 gen=+0.060 不一致
+  step_len_std   real=+0.001 gen=-0.276 不一致
+  step_w_mean    real=-0.069 gen=+0.001 不一致
+  step_w_std     real=-0.005 gen=+0.022 不一致
+  step_time      real=-0.071 gen=+0.015 不一致
+  speed          real=+0.000 gen=+4.001 不一致
+  foot_lift      real=-0.401 gen=+0.070 不一致
+  stoop          real=-0.152 gen=+0.068 不一致
+  arm_swing      real=-0.745 gen=+0.351 不一致
+  eMoS_min       real=+0.028 gen=-0.521 不一致
+  eMoS_std       real=+0.070 gen=+0.472 一致
+  stride_cv      real=+0.000 gen=-854802.132 不一致
+  step_asym      real=-0.100 gen=-0.025 一致
+  head_range     real=-0.053 gen=-0.170 一致
+方向一致：4/15（|real|>0.05）
+ON/OFF 编辑特征组间平均绝对差 = 0.3244（std 尺度）

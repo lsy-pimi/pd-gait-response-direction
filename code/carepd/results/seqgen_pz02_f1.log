@@ -1,0 +1,8 @@
+  --- fold 1 (gen) ---
+    ep  5 recon= 122.27 typical=  95.95 NN= 8.34 recon/NN= 14.66 [fail]
+    ep 10 recon= 117.85 typical=  89.83 NN= 8.34 recon/NN= 14.13 [fail]
+    ep 15 recon= 114.59 typical=  86.83 NN= 8.34 recon/NN= 13.74 [fail]
+    ep 20 recon= 125.99 typical= 100.80 NN= 8.34 recon/NN= 15.11 [fail]
+    ep 25 recon= 136.15 typical= 110.91 NN= 8.34 recon/NN= 16.33 [fail]
+    ep 30 recon= 139.77 typical= 115.22 NN= 8.34 recon/NN= 16.76 [fail]
+gen-only 模式：只产出 checkpoint 与质量日志，不评估分类

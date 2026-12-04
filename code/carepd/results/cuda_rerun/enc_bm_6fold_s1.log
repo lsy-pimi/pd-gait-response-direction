@@ -1,0 +1,2 @@
+BMCLab   6fold  enc-only(no-diff) 3task sev Acc/F1/k=0.574/0.574/0.361 med Acc/F1/k=0.501/0.527/-0.001 feat MAE/rho=0.527/0.482 n=4502
+  saved <repo>\code\carepd\results\enc_only_3task_BMCLab_6fold_seed1.npz

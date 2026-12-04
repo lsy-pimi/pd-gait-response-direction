@@ -1,0 +1,45 @@
+TOTAL JOBS 22
+[SKIP] rf_6fold_seed0
+[RUN ] rf_6fold_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\rf_6fold_seed1.log
+[DONE] rf_6fold_seed1 exit=0 22s
+[RUN ] rf_6fold_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\rf_6fold_seed2.log
+[DONE] rf_6fold_seed2 exit=0 22s
+[RUN ] rf_loso_seed0 -> <repo>\code\carepd\results\table1_3seed_logs\rf_loso_seed0.log
+[DONE] rf_loso_seed0 exit=0 64s
+[RUN ] rf_loso_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\rf_loso_seed1.log
+[DONE] rf_loso_seed1 exit=0 53s
+[RUN ] rf_loso_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\rf_loso_seed2.log
+[DONE] rf_loso_seed2 exit=0 62s
+[RUN ] mixste_6fold_seed0 -> <repo>\code\carepd\results\table1_3seed_logs\mixste_6fold_seed0.log
+[DONE] mixste_6fold_seed0 exit=0 453s
+[RUN ] mixste_6fold_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\mixste_6fold_seed1.log
+[DONE] mixste_6fold_seed1 exit=0 452s
+[RUN ] mixste_6fold_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\mixste_6fold_seed2.log
+[DONE] mixste_6fold_seed2 exit=0 452s
+[RUN ] mixste_loso_seed0 -> <repo>\code\carepd\results\table1_3seed_logs\mixste_loso_seed0.log
+[DONE] mixste_loso_seed0 exit=0 1393s
+[RUN ] mixste_loso_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\mixste_loso_seed1.log
+[DONE] mixste_loso_seed1 exit=0 1394s
+[RUN ] mixste_loso_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\mixste_loso_seed2.log
+[DONE] mixste_loso_seed2 exit=0 1387s
+[RUN ] gaitformer_6fold_seed0 -> <repo>\code\carepd\results\table1_3seed_logs\gaitformer_6fold_seed0.log
+[DONE] gaitformer_6fold_seed0 exit=0 352s
+[RUN ] gaitformer_6fold_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\gaitformer_6fold_seed1.log
+[DONE] gaitformer_6fold_seed1 exit=0 351s
+[RUN ] gaitformer_6fold_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\gaitformer_6fold_seed2.log
+[DONE] gaitformer_6fold_seed2 exit=0 351s
+[RUN ] gaitformer_loso_seed0 -> <repo>\code\carepd\results\table1_3seed_logs\gaitformer_loso_seed0.log
+[DONE] gaitformer_loso_seed0 exit=0 1083s
+[RUN ] gaitformer_loso_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\gaitformer_loso_seed1.log
+[DONE] gaitformer_loso_seed1 exit=0 1087s
+[RUN ] gaitformer_loso_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\gaitformer_loso_seed2.log
+[DONE] gaitformer_loso_seed2 exit=0 1289s
+[RUN ] enc_loso_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\enc_loso_seed1.log
+[DONE] enc_loso_seed1 exit=0 626s
+[RUN ] enc_loso_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\enc_loso_seed2.log
+[DONE] enc_loso_seed2 exit=0 625s
+[RUN ] ours_loso_seed1 -> <repo>\code\carepd\results\table1_3seed_logs\ours_loso_seed1.log
+[DONE] ours_loso_seed1 exit=0 1245s
+[RUN ] ours_loso_seed2 -> <repo>\code\carepd\results\table1_3seed_logs\ours_loso_seed2.log
+[DONE] ours_loso_seed2 exit=0 1111s
+ALL DONE

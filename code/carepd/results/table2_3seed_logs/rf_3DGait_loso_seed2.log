@@ -1,0 +1,2 @@
+device cuda rf 3DGait loso seed 2
+RESULT rf             3DGait   loso   seed2 sevAcc 0.405 medAcc — n=1660

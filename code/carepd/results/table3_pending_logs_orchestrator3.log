@@ -1,0 +1,122 @@
+TOTAL JOBS 60
+[RUN ] sevmed_BMCLab_6fold_wd0.0001_seed0
+[DONE] sevmed_BMCLab_6fold_wd0.0001_seed0 exit=0 240s
+[RUN ] sevmed_BMCLab_6fold_wd0.0001_seed1
+[DONE] sevmed_BMCLab_6fold_wd0.0001_seed1 exit=0 235s
+[RUN ] sevmed_BMCLab_6fold_wd0.0001_seed2
+[DONE] sevmed_BMCLab_6fold_wd0.0001_seed2 exit=0 234s
+[RUN ] nocond_BMCLab_6fold_wd0.0001_seed0
+[DONE] nocond_BMCLab_6fold_wd0.0001_seed0 exit=0 228s
+[RUN ] nocond_BMCLab_6fold_wd0.0001_seed1
+[DONE] nocond_BMCLab_6fold_wd0.0001_seed1 exit=0 228s
+[RUN ] nocond_BMCLab_6fold_wd0.0001_seed2
+[DONE] nocond_BMCLab_6fold_wd0.0001_seed2 exit=0 228s
+[RUN ] cond_sevfeat_BMCLab_6fold_wd0.0001_seed0
+[DONE] cond_sevfeat_BMCLab_6fold_wd0.0001_seed0 exit=0 236s
+[RUN ] cond_sevfeat_BMCLab_6fold_wd0.0001_seed1
+[DONE] cond_sevfeat_BMCLab_6fold_wd0.0001_seed1 exit=0 237s
+[RUN ] cond_sevfeat_BMCLab_6fold_wd0.0001_seed2
+[DONE] cond_sevfeat_BMCLab_6fold_wd0.0001_seed2 exit=0 236s
+[RUN ] cond_medfeat_BMCLab_6fold_wd0.0001_seed0
+[DONE] cond_medfeat_BMCLab_6fold_wd0.0001_seed0 exit=0 236s
+[RUN ] cond_medfeat_BMCLab_6fold_wd0.0001_seed1
+[DONE] cond_medfeat_BMCLab_6fold_wd0.0001_seed1 exit=0 236s
+[RUN ] cond_medfeat_BMCLab_6fold_wd0.0001_seed2
+[DONE] cond_medfeat_BMCLab_6fold_wd0.0001_seed2 exit=0 238s
+[RUN ] onehot_BMCLab_6fold_wd0.0001_seed0
+[DONE] onehot_BMCLab_6fold_wd0.0001_seed0 exit=0 235s
+[RUN ] onehot_BMCLab_6fold_wd0.0001_seed1
+[DONE] onehot_BMCLab_6fold_wd0.0001_seed1 exit=0 235s
+[RUN ] onehot_BMCLab_6fold_wd0.0001_seed2
+[DONE] onehot_BMCLab_6fold_wd0.0001_seed2 exit=0 235s
+[RUN ] heads1_BMCLab_6fold_wd0.0001_seed0
+[DONE] heads1_BMCLab_6fold_wd0.0001_seed0 exit=0 140s
+[RUN ] heads1_BMCLab_6fold_wd0.0001_seed1
+[DONE] heads1_BMCLab_6fold_wd0.0001_seed1 exit=0 138s
+[RUN ] heads1_BMCLab_6fold_wd0.0001_seed2
+[DONE] heads1_BMCLab_6fold_wd0.0001_seed2 exit=0 138s
+[RUN ] d32_BMCLab_6fold_wd0.0001_seed0
+[DONE] d32_BMCLab_6fold_wd0.0001_seed0 exit=0 207s
+[RUN ] d32_BMCLab_6fold_wd0.0001_seed1
+[DONE] d32_BMCLab_6fold_wd0.0001_seed1 exit=0 205s
+[RUN ] d32_BMCLab_6fold_wd0.0001_seed2
+[DONE] d32_BMCLab_6fold_wd0.0001_seed2 exit=0 204s
+[RUN ] d128_BMCLab_6fold_wd0.0001_seed0
+[DONE] d128_BMCLab_6fold_wd0.0001_seed0 exit=0 336s
+[RUN ] d128_BMCLab_6fold_wd0.0001_seed1
+[DONE] d128_BMCLab_6fold_wd0.0001_seed1 exit=0 336s
+[RUN ] d128_BMCLab_6fold_wd0.0001_seed2
+[DONE] d128_BMCLab_6fold_wd0.0001_seed2 exit=0 336s
+[RUN ] layers1_BMCLab_6fold_wd0.0001_seed0
+[DONE] layers1_BMCLab_6fold_wd0.0001_seed0 exit=0 154s
+[RUN ] layers1_BMCLab_6fold_wd0.0001_seed1
+[DONE] layers1_BMCLab_6fold_wd0.0001_seed1 exit=0 154s
+[RUN ] layers1_BMCLab_6fold_wd0.0001_seed2
+[DONE] layers1_BMCLab_6fold_wd0.0001_seed2 exit=0 154s
+[RUN ] layers4_BMCLab_6fold_wd0.0001_seed0
+[DONE] layers4_BMCLab_6fold_wd0.0001_seed0 exit=0 404s
+[RUN ] layers4_BMCLab_6fold_wd0.0001_seed1
+[DONE] layers4_BMCLab_6fold_wd0.0001_seed1 exit=0 404s
+[RUN ] layers4_BMCLab_6fold_wd0.0001_seed2
+[DONE] layers4_BMCLab_6fold_wd0.0001_seed2 exit=0 404s
+[RUN ] tcn_BMCLab_6fold_wd0.0001_seed0
+[DONE] tcn_BMCLab_6fold_wd0.0001_seed0 exit=0 86s
+[RUN ] tcn_BMCLab_6fold_wd0.0001_seed1
+[DONE] tcn_BMCLab_6fold_wd0.0001_seed1 exit=0 86s
+[RUN ] tcn_BMCLab_6fold_wd0.0001_seed2
+[DONE] tcn_BMCLab_6fold_wd0.0001_seed2 exit=0 86s
+[RUN ] diff500_BMCLab_6fold_wd0.0001_seed0
+[DONE] diff500_BMCLab_6fold_wd0.0001_seed0 exit=0 238s
+[RUN ] diff500_BMCLab_6fold_wd0.0001_seed1
+[DONE] diff500_BMCLab_6fold_wd0.0001_seed1 exit=0 238s
+[RUN ] diff500_BMCLab_6fold_wd0.0001_seed2
+[DONE] diff500_BMCLab_6fold_wd0.0001_seed2 exit=0 238s
+[RUN ] diff2000_BMCLab_6fold_wd0.0001_seed0
+[DONE] diff2000_BMCLab_6fold_wd0.0001_seed0 exit=0 240s
+[RUN ] diff2000_BMCLab_6fold_wd0.0001_seed1
+[DONE] diff2000_BMCLab_6fold_wd0.0001_seed1 exit=0 238s
+[RUN ] diff2000_BMCLab_6fold_wd0.0001_seed2
+[DONE] diff2000_BMCLab_6fold_wd0.0001_seed2 exit=0 238s
+[RUN ] win15_BMCLab_6fold_wd0.0001_seed0
+[DONE] win15_BMCLab_6fold_wd0.0001_seed0 exit=0 197s
+[RUN ] win15_BMCLab_6fold_wd0.0001_seed1
+[DONE] win15_BMCLab_6fold_wd0.0001_seed1 exit=0 197s
+[RUN ] win15_BMCLab_6fold_wd0.0001_seed2
+[DONE] win15_BMCLab_6fold_wd0.0001_seed2 exit=0 194s
+[RUN ] win45_BMCLab_6fold_wd0.0001_seed0
+[DONE] win45_BMCLab_6fold_wd0.0001_seed0 exit=0 271s
+[RUN ] win45_BMCLab_6fold_wd0.0001_seed1
+[DONE] win45_BMCLab_6fold_wd0.0001_seed1 exit=0 271s
+[RUN ] win45_BMCLab_6fold_wd0.0001_seed2
+[DONE] win45_BMCLab_6fold_wd0.0001_seed2 exit=0 271s
+[RUN ] win60_BMCLab_6fold_wd0.0001_seed0
+[DONE] win60_BMCLab_6fold_wd0.0001_seed0 exit=0 272s
+[RUN ] win60_BMCLab_6fold_wd0.0001_seed1
+[DONE] win60_BMCLab_6fold_wd0.0001_seed1 exit=0 273s
+[RUN ] win60_BMCLab_6fold_wd0.0001_seed2
+[DONE] win60_BMCLab_6fold_wd0.0001_seed2 exit=0 272s
+[RUN ] stride30_BMCLab_6fold_wd0.0001_seed0
+[DONE] stride30_BMCLab_6fold_wd0.0001_seed0 exit=0 132s
+[RUN ] stride30_BMCLab_6fold_wd0.0001_seed1
+[DONE] stride30_BMCLab_6fold_wd0.0001_seed1 exit=0 132s
+[RUN ] stride30_BMCLab_6fold_wd0.0001_seed2
+[DONE] stride30_BMCLab_6fold_wd0.0001_seed2 exit=0 132s
+[RUN ] unknowmed_3DGait_loso_wd0.0001_seed0
+[DONE] unknowmed_3DGait_loso_wd0.0001_seed0 exit=0 595s
+[RUN ] unknowmed_3DGait_loso_wd0.0001_seed1
+[DONE] unknowmed_3DGait_loso_wd0.0001_seed1 exit=0 596s
+[RUN ] unknowmed_3DGait_loso_wd0.0001_seed2
+[DONE] unknowmed_3DGait_loso_wd0.0001_seed2 exit=0 596s
+[RUN ] unknowmed_T-SDU-PD_loso_wd0.0001_seed0
+[DONE] unknowmed_T-SDU-PD_loso_wd0.0001_seed0 exit=0 633s
+[RUN ] unknowmed_T-SDU-PD_loso_wd0.0001_seed1
+[DONE] unknowmed_T-SDU-PD_loso_wd0.0001_seed1 exit=0 633s
+[RUN ] unknowmed_T-SDU-PD_loso_wd0.0001_seed2
+[DONE] unknowmed_T-SDU-PD_loso_wd0.0001_seed2 exit=0 634s
+[RUN ] reg_BMCLab_6fold_wd0.01_seed0
+[DONE] reg_BMCLab_6fold_wd0.01_seed0 exit=0 238s
+[RUN ] reg_BMCLab_6fold_wd0.01_seed1
+[DONE] reg_BMCLab_6fold_wd0.01_seed1 exit=0 238s
+[RUN ] reg_BMCLab_6fold_wd0.01_seed2
+[DONE] reg_BMCLab_6fold_wd0.01_seed2 exit=0 238s
+ALL DONE

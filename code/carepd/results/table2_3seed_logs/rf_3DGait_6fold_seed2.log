@@ -1,0 +1,2 @@
+device cuda rf 3DGait 6fold seed 2
+RESULT rf             3DGait   6fold  seed2 sevAcc 0.453 medAcc — n=1660

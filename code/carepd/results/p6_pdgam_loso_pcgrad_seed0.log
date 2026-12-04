@@ -1,0 +1,34 @@
+  fold 1 ep 10/15 loss 1.4431
+  fold 2 ep 10/15 loss 1.1879
+  fold 3 ep 10/15 loss 1.4250
+  fold 4 ep 10/15 loss 1.3457
+  fold 5 ep 10/15 loss 1.5043
+  fold 6 ep 10/15 loss 1.2822
+  fold 7 ep 10/15 loss 1.3825
+  fold 8 ep 10/15 loss 1.3906
+  fold 9 ep 10/15 loss 1.2722
+  fold 10 ep 10/15 loss 1.2691
+  fold 11 ep 10/15 loss 1.1758
+  fold 12 ep 10/15 loss 1.3122
+  fold 13 ep 10/15 loss 1.2505
+  fold 14 ep 10/15 loss 1.4560
+  fold 15 ep 10/15 loss 1.3383
+  fold 16 ep 10/15 loss 1.3528
+  fold 17 ep 10/15 loss 1.3362
+  fold 18 ep 10/15 loss 1.5457
+  fold 19 ep 10/15 loss 1.3302
+  fold 20 ep 10/15 loss 1.4307
+  fold 21 ep 10/15 loss 1.3370
+  fold 22 ep 10/15 loss 1.4296
+  fold 23 ep 10/15 loss 1.4686
+  fold 24 ep 10/15 loss 1.4142
+  fold 25 ep 10/15 loss 1.2764
+  fold 26 ep 10/15 loss 1.5051
+  fold 27 ep 10/15 loss 1.1542
+  fold 28 ep 10/15 loss 1.5017
+  fold 29 ep 10/15 loss 1.4472
+  fold 30 ep 10/15 loss 1.2729
+=== PD-GaM loso folds=30 ===
+severity_window {'acc': 0.832488822652757, 'f1': 0.8608705792132693, 'kappa': 0.750434345911001}
+severity {'acc': 0.9, 'f1': 0.8808063916759569, 'kappa': 0.8461538461538461}
+features_window {'mae': 0.3276961147785187, 'rho': 0.6287288906287347}

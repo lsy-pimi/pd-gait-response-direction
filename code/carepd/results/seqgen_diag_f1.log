@@ -1,0 +1,34 @@
+  --- fold 1 (gen) ---
+    ep  1 l_diff=0.9348
+    ep  2 l_diff=0.8740
+    ep  3 l_diff=0.8486
+    ep  4 l_diff=0.8330
+    ep  5 l_diff=0.8217
+    ep  5 recon= 122.27 typical=  95.95 NN= 8.34 recon/NN= 14.66 [fail]
+    ep  6 l_diff=0.8137
+    ep  7 l_diff=0.8083
+    ep  8 l_diff=0.8062
+    ep  9 l_diff=0.7990
+    ep 10 l_diff=0.7956
+    ep 10 recon= 117.85 typical=  89.83 NN= 8.34 recon/NN= 14.13 [fail]
+    ep 11 l_diff=0.7930
+    ep 12 l_diff=0.7903
+    ep 13 l_diff=0.7885
+    ep 14 l_diff=0.7862
+    ep 15 l_diff=0.7844
+    ep 15 recon= 114.59 typical=  86.83 NN= 8.34 recon/NN= 13.74 [fail]
+    ep 16 l_diff=0.7821
+    ep 17 l_diff=0.7798
+    ep 18 l_diff=0.7794
+    ep 19 l_diff=0.7775
+    ep 20 l_diff=0.7758
+    ep 20 recon= 125.99 typical= 100.80 NN= 8.34 recon/NN= 15.11 [fail]
+    [diag] 单步 x0 还原（给定真实 z+类码）
+      t=  50  ||x0h-x0||=  23.09  rms(x0h)= 1.54  rms(x0)= 2.34
+      t= 200  ||x0h-x0||=  38.27  rms(x0h)= 1.65  rms(x0)= 2.34
+      t= 400  ||x0h-x0||=  74.69  rms(x0h)= 2.19  rms(x0)= 2.34
+      t= 600  ||x0h-x0||= 129.73  rms(x0h)= 3.22  rms(x0)= 2.34
+      t= 800  ||x0h-x0||= 165.69  rms(x0h)= 3.81  rms(x0)= 2.34
+      t= 950  ||x0h-x0||= 174.77  rms(x0h)= 3.95  rms(x0)= 2.34
+    [diag] 从加噪起点(x_T←真实窗)50 步 DDIM: 126.51
+gen-only 模式：只产出 checkpoint 与质量日志，不评估分类

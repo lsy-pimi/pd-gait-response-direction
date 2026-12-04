@@ -1,0 +1,26 @@
+  --- fold 1 (gen) ---
+    ep  1 l_diff=0.5638
+    ep  2 l_diff=0.3097
+    ep  3 l_diff=0.2369
+    ep  4 l_diff=0.2191
+    ep  5 l_diff=0.2000
+    ep  5 recon=  45.59 typical=  30.78 NN= 8.34 recon/NN=  5.47 [fail] | 中位 recon= 22.65 typ= 29.63 NN= 7.17 | 类均=  70.18
+    ep  6 l_diff=0.1904
+    ep  7 l_diff=0.1891
+    ep  8 l_diff=0.1828
+    ep  9 l_diff=0.1618
+    ep 10 l_diff=0.1607
+    ep 10 recon=  41.27 typical=  40.21 NN= 8.34 recon/NN=  4.95 [fail] | 中位 recon= 17.93 typ= 39.72 NN= 7.17 | 类均=  70.18
+    ep 11 l_diff=0.1580
+    ep 12 l_diff=0.1539
+    ep 13 l_diff=0.1540
+    ep 14 l_diff=0.1429
+    ep 15 l_diff=0.1358
+    ep 15 recon=  40.91 typical=  29.15 NN= 8.34 recon/NN=  4.91 [fail] | 中位 recon= 15.07 typ= 25.79 NN= 7.17 | 类均=  70.18
+    ep 16 l_diff=0.1445
+    ep 17 l_diff=0.1452
+    ep 18 l_diff=0.1394
+    ep 19 l_diff=0.1352
+    ep 20 l_diff=0.1315
+    ep 20 recon=  38.10 typical=  25.95 NN= 8.34 recon/NN=  4.57 [fail] | 中位 recon= 14.54 typ= 25.04 NN= 7.17 | 类均=  70.18
+gen-only 模式：只产出 checkpoint 与质量日志，不评估分类

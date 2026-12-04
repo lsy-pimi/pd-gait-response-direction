@@ -1,0 +1,12 @@
+======================================================================
+[RUN] enc_bm_6fold_s0 -u <repo>\code\carepd\baseline_enc_only_3task.py --epochs 50 --seed 0 --jobs BMCLab|6fold
+[DONE] enc_bm_6fold_s0 exit=0 256s
+    BMCLab   6fold  enc-only(no-diff) 3task sev Acc/F1/k=0.576/0.573/0.362 med Acc/F1/k=0.550/0.571/0.097 feat MAE/rho=0.561/0.431 n=4502
+      saved <repo>\code\carepd\results\enc_only_3task_BMCLab_6fold_seed0.npz
+======================================================================
+[RUN] enc_bm_6fold_s1 -u <repo>\code\carepd\baseline_enc_only_3task.py --epochs 50 --seed 1 --jobs BMCLab|6fold
+[DONE] enc_bm_6fold_s1 exit=0 409s
+    BMCLab   6fold  enc-only(no-diff) 3task sev Acc/F1/k=0.574/0.574/0.361 med Acc/F1/k=0.501/0.527/-0.001 feat MAE/rho=0.527/0.482 n=4502
+      saved <repo>\code\carepd\results\enc_only_3task_BMCLab_6fold_seed1.npz
+======================================================================
+[RUN] enc_bm_6fold_s2 -u <repo>\code\carepd\baseline_enc_only_3task.py --epochs 50 --seed 2 --jobs BMCLab|6fold

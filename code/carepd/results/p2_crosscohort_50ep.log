@@ -1,0 +1,21 @@
+pool: train 23506 win / test 8204 win (86 vs 24 subjects)
+CURVE ep=30 sevF1=0.4097 sevKappa=0.2763 medF1=0.6620 medKappa=-0.0133 featMAE=0.4185 featRHO=0.5595
+CURVE ep=40 sevF1=0.4172 sevKappa=0.2904 medF1=0.7009 medKappa=-0.0037 featMAE=0.4144 featRHO=0.5589
+CURVE ep=50 sevF1=0.3885 sevKappa=0.2452 medF1=0.7413 medKappa=0.0704 featMAE=0.4047 featRHO=0.5604
+
+=== P2 pooled (fixed split, 50ep) ===
+severity_window {'acc': 0.4952462213554364, 'f1': 0.3884814867891438, 'kappa': 0.24515098962608117}
+medication_window {'acc': 0.6046511627906976, 'f1': 0.7412712623097583, 'kappa': 0.07043697501177049}
+features_window {'mae': 0.40471741557121277, 'rho': 0.5603755598177736}
+
+=== 按队列分解 ===
+  BMCLab     severity_window {'acc': 0.6935704514363885, 'f1': 0.6570191048142727, 'kappa': 0.5202456432313336}
+  BMCLab     medication_window {'acc': 0.6046511627906976, 'f1': 0.7412712623097583, 'kappa': 0.07043697501177049}
+  BMCLab     features_window  {'mae': 0.3359263241291046, 'rho': 0.5024922404755188}
+  PD-GaM     severity_window {'acc': 0.4938692098092643, 'f1': 0.40110292333488196, 'kappa': 0.22801657105557582}
+  PD-GaM     features_window  {'mae': 0.39773309230804443, 'rho': 0.5873782481428563}
+  3DGait     severity_window {'acc': 0.24603174603174602, 'f1': 0.2316990425403904, 'kappa': 0.03560098695805436}
+  3DGait     features_window  {'mae': 0.5602123737335205, 'rho': 0.2633880779301426}
+  T-SDU-PD   severity_window {'acc': 0.48495897903372837, 'f1': 0.3192986326235183, 'kappa': 0.1750968567956802}
+  T-SDU-PD   features_window  {'mae': 0.4165029227733612, 'rho': 0.390068837652082}
+saved model p2_pool_model.pt

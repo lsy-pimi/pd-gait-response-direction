@@ -1,0 +1,17 @@
+===== P5 治疗响应轴（冻结协议） =====
+[轴推导] BMCLab train 配对受试者 16，原始差向量范数 0.908，轴 w 单位化
+[轴权重] arm_swing:+0.816 | foot_lift:+0.429 | step_len_mean:+0.274 | stoop:+0.158 | cadence:+0.126 | step_asym:+0.112 | step_time:+0.080 | step_w_mean:+0.077
+[个体一致性] Δ_i·w 均值 0.908，全部为正 81.25%
+[内部配对] 受试者内 AUC 0.739±0.207 (19 人，range 0.346–1.000)
+[内部配对] ON>OFF 检出率 84.2%；Δz +0.816±0.924 | SRM 0.860 | t=3.75, p=1.47e-03
+<repo>\code\carepd\p5_treatment_axis.py:126: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  rho = stats.spearmanr(sc, Fn[:, j]).statistic
+[分量单调性] 严格单调(5/5 分位) 9/15；≥3/4 转向一致 11/15；|ρ|≥0.5 的特征 6/15；中位 |ρ| 0.396
+[单调性 top6] arm_swing:ρ=+0.81 | step_len_mean:ρ=+0.80 | step_asym:ρ=+0.79 | foot_lift:ρ=+0.76 | cadence:ρ=+0.57 | step_w_mean:ρ=+0.53
+[严重度锚定] BMCLab    n=23 β=-0.474 [-0.661,-0.286] p=6.81e-05 Spearman ρ=-0.669
+[严重度锚定] PD-GaM    n=30 β=-0.338 [-0.431,-0.245] p=9.99e-08 Spearman ρ=-0.820
+[严重度锚定] 3DGait    n=43 β=-0.971 [-1.268,-0.674] p=1.13e-07 Spearman ρ=-0.632
+[严重度锚定] T-SDU-PD  n=14 β=-0.499 [-1.126,+0.129] p=1.45e-01 Spearman ρ=-0.374
+[Meta 汇总] pooled β=-0.553 [-0.819,-0.286] p=4.73e-05 | Q=16.54, I²=81.9%, τ²=0.0525
+[外部服药] E-LC     paired n=17 Δz=+1.217±1.118 | SRM 1.056 | t=4.36, p=4.91e-04
+[外部服药] BMCLab   paired n=19 Δz=+0.816±0.924 | SRM 0.860 | t=3.75, p=1.47e-03

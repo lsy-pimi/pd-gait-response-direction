@@ -1,0 +1,2 @@
+device cuda rf PD-GaM 6fold seed 2
+RESULT rf             PD-GaM   6fold  seed2 sevAcc 0.662 medAcc — n=20130

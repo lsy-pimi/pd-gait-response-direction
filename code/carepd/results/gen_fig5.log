@@ -1,0 +1,15 @@
+train 3771 eval 731
+<python-env>\Lib\site-packages\numpy\linalg\linalg.py:2582: RuntimeWarning: overflow encountered in multiply
+  s = (x.conj() * x).real
+<repo>\code\carepd\_feat_block.py:34: RuntimeWarning: divide by zero encountered in divide
+  xcom = pelvis + vel / np.sqrt(9.81 / leg_len)
+<python-env>\Lib\site-packages\numpy\core\_methods.py:173: RuntimeWarning: invalid value encountered in subtract
+  x = asanyarray(arr - arrmean)
+<python-env>\Lib\site-packages\numpy\core\_methods.py:176: RuntimeWarning: overflow encountered in multiply
+  x = um.multiply(x, x, out=x)
+<repo>\code\carepd\gen_fig5_samples.py:131: RuntimeWarning: invalid value encountered in subtract
+  return np.abs(L0 - np.median(L0, axis=1, keepdims=True)).ravel()
+saved <repo>\code\carepd\results\fig5_data.npz
+  sev0: gen n=300 real n=166 step_len gen=0.00 real=0.81
+  sev1: gen n=300 real n=163 step_len gen=0.00 real=0.38
+  sev2: gen n=300 real n=402 step_len gen=0.00 real=0.29

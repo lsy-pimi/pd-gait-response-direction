@@ -1,0 +1,722 @@
+device cuda sevmed 0
+RESULT sevmed       BMCLab   6fold  seed0 sevF1 0.608 medF1 0.592 rho -0.054 n=4502
+device cuda sevmed 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\sevmed_BMCLab_6fold_seed1.npz'
+device cuda sevmed 2
+RESULT sevmed       BMCLab   6fold  seed2 sevF1 0.576 medF1 0.553 rho 0.010 n=4502
+device cuda nocond 0
+RESULT nocond       BMCLab   6fold  seed0 sevF1 0.601 medF1 0.531 rho 0.452 n=4502
+device cuda nocond 1
+RESULT nocond       BMCLab   6fold  seed1 sevF1 0.551 medF1 0.514 rho 0.467 n=4502
+device cuda nocond 2
+RESULT nocond       BMCLab   6fold  seed2 sevF1 0.580 medF1 0.584 rho 0.417 n=4502
+device cuda cond_sevfeat 0
+RESULT cond_sevfeat BMCLab   6fold  seed0 sevF1 0.576 medF1 0.552 rho 0.401 n=4502
+device cuda cond_sevfeat 1
+RESULT cond_sevfeat BMCLab   6fold  seed1 sevF1 0.619 medF1 0.483 rho 0.493 n=4502
+device cuda cond_sevfeat 2
+RESULT cond_sevfeat BMCLab   6fold  seed2 sevF1 0.588 medF1 0.548 rho 0.418 n=4502
+device cuda cond_medfeat 0
+RESULT cond_medfeat BMCLab   6fold  seed0 sevF1 0.547 medF1 0.536 rho 0.439 n=4502
+device cuda cond_medfeat 1
+RESULT cond_medfeat BMCLab   6fold  seed1 sevF1 0.565 medF1 0.554 rho 0.448 n=4502
+device cuda cond_medfeat 2
+RESULT cond_medfeat BMCLab   6fold  seed2 sevF1 0.613 medF1 0.570 rho 0.456 n=4502
+device cuda onehot 0
+RESULT onehot       BMCLab   6fold  seed0 sevF1 0.554 medF1 0.558 rho 0.428 n=4502
+device cuda onehot 1
+RESULT onehot       BMCLab   6fold  seed1 sevF1 0.570 medF1 0.510 rho 0.454 n=4502
+device cuda onehot 2
+RESULT onehot       BMCLab   6fold  seed2 sevF1 0.560 medF1 0.600 rho 0.431 n=4502
+device cuda heads1 0
+RESULT heads1       BMCLab   6fold  seed0 sevF1 0.571 medF1 0.513 rho 0.421 n=4502
+device cuda heads1 1
+RESULT heads1       BMCLab   6fold  seed1 sevF1 0.595 medF1 0.592 rho 0.437 n=4502
+device cuda heads1 2
+RESULT heads1       BMCLab   6fold  seed2 sevF1 0.422 medF1 0.532 rho 0.433 n=4502
+device cuda d32 0
+RESULT d32          BMCLab   6fold  seed0 sevF1 0.585 medF1 0.590 rho 0.387 n=4502
+device cuda d32 1
+RESULT d32          BMCLab   6fold  seed1 sevF1 0.554 medF1 0.586 rho 0.418 n=4502
+device cuda d32 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\d32_BMCLab_6fold_seed2.npz'
+device cuda d128 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\d128_BMCLab_6fold_seed0.npz'
+device cuda d128 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\d128_BMCLab_6fold_seed1.npz'
+device cuda d128 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\d128_BMCLab_6fold_seed2.npz'
+device cuda layers1 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\layers1_BMCLab_6fold_seed0.npz'
+device cuda layers1 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\layers1_BMCLab_6fold_seed1.npz'
+device cuda layers1 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\layers1_BMCLab_6fold_seed2.npz'
+device cuda layers4 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\layers4_BMCLab_6fold_seed0.npz'
+device cuda layers4 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\layers4_BMCLab_6fold_seed1.npz'
+device cuda layers4 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\layers4_BMCLab_6fold_seed2.npz'
+device cuda tcn 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\tcn_BMCLab_6fold_seed0.npz'
+device cuda tcn 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\tcn_BMCLab_6fold_seed1.npz'
+device cuda tcn 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\tcn_BMCLab_6fold_seed2.npz'
+device cuda diff500 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\diff500_BMCLab_6fold_seed0.npz'
+device cuda diff500 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\diff500_BMCLab_6fold_seed1.npz'
+device cuda diff500 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\diff500_BMCLab_6fold_seed2.npz'
+device cuda diff2000 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\diff2000_BMCLab_6fold_seed0.npz'
+device cuda diff2000 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\diff2000_BMCLab_6fold_seed1.npz'
+device cuda diff2000 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\diff2000_BMCLab_6fold_seed2.npz'
+device cuda win15 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win15_BMCLab_6fold_seed0.npz'
+device cuda win15 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win15_BMCLab_6fold_seed1.npz'
+device cuda win15 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win15_BMCLab_6fold_seed2.npz'
+device cuda win45 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win45_BMCLab_6fold_seed0.npz'
+device cuda win45 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win45_BMCLab_6fold_seed1.npz'
+device cuda win45 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win45_BMCLab_6fold_seed2.npz'
+device cuda win60 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win60_BMCLab_6fold_seed0.npz'
+device cuda win60 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win60_BMCLab_6fold_seed1.npz'
+device cuda win60 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\win60_BMCLab_6fold_seed2.npz'
+device cuda stride30 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\stride30_BMCLab_6fold_seed0.npz'
+device cuda stride30 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\stride30_BMCLab_6fold_seed1.npz'
+device cuda stride30 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\stride30_BMCLab_6fold_seed2.npz'
+device cuda unknowmed 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\unknowmed_BMCLab_6fold_seed0.npz'
+device cuda unknowmed 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\unknowmed_BMCLab_6fold_seed1.npz'
+device cuda unknowmed 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\unknowmed_BMCLab_6fold_seed2.npz'
+device cuda reg 0
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\reg_BMCLab_6fold_seed0.npz'
+device cuda reg 1
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\reg_BMCLab_6fold_seed1.npz'
+device cuda reg 2
+Traceback (most recent call last):
+  File "<repo>\code\carepd\train_ablation.py", line 141, in <module>
+    run(a.cfg, a.cohort, a.protocol, a.seed, a.epochs, a.wd)
+  File "<repo>\code\carepd\train_ablation.py", line 126, in run
+    np.savez(os.path.join(OUT, f"{cfg}_{cohort}_{protocol}_seed{seed}.npz"), **r)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 639, in savez
+    _savez(file, args, kwds, False)
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 736, in _savez
+    zipf = zipfile_factory(file, mode="w", compression=compression)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\site-packages\numpy\lib\npyio.py", line 103, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-env>\Lib\zipfile.py", line 1284, in __init__
+    self.fp = io.open(file, filemode)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: '<repo>\\code\\carepd\\results\\table3_new\\reg_BMCLab_6fold_seed2.npz'

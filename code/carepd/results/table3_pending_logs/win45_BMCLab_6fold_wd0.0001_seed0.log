@@ -1,0 +1,2 @@
+device cuda win45 0
+RESULT win45        BMCLab   6fold  seed0 sevF1 0.999 medF1 0.993 rho 0.673 n=3721

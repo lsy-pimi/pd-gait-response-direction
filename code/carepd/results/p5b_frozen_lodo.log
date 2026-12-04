@@ -1,0 +1,24 @@
+[源训练] BMCLab train 3771 窗口, 50 epochs, 冻结缩放与权重
+  ep 10/50
+  ep 20/50
+  ep 30/50
+  ep 40/50
+  ep 50/50
+
+=== P5b 冻结模型跨队列纯推理（源：BMCLab official train）===
+| Cohort | Mode | Sev F1 | Sev κ | Feat MAE | Feat ρ |
+|---|---|---:|---:|---:|---:|
+| PD-GaM | frozen | 0.177 | -0.074 | 5.401 | 0.234 |
+  [PD-GaM frozen] n=5872 sev F1 0.177 κ -0.074 | feat MAE 5.401 ρ 0.234
+| PD-GaM | per_cohort | 0.318 | 0.144 | 5.259 | 0.344 |
+  [PD-GaM per_cohort] n=5872 sev F1 0.318 κ 0.144 | feat MAE 5.259 ρ 0.344
+| 3DGait | frozen | 0.216 | 0.067 | 4.974 | 0.141 |
+  [3DGait frozen] n=1660 sev F1 0.216 κ 0.067 | feat MAE 4.974 ρ 0.141
+| 3DGait | per_cohort | 0.238 | 0.051 | 4.933 | 0.229 |
+  [3DGait per_cohort] n=1660 sev F1 0.238 κ 0.051 | feat MAE 4.933 ρ 0.229
+| T-SDU-PD | frozen | 0.256 | 0.017 | 4.601 | 0.115 |
+  [T-SDU-PD frozen] n=5418 sev F1 0.256 κ 0.017 | feat MAE 4.601 ρ 0.115
+| T-SDU-PD | per_cohort | 0.415 | 0.123 | 4.601 | 0.265 |
+  [T-SDU-PD per_cohort] n=5418 sev F1 0.415 κ 0.123 | feat MAE 4.601 ρ 0.265
+| E-LC | frozen | n/a | — | — | — |
+| E-LC | per_cohort | n/a | — | — | — |

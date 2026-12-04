@@ -1,0 +1,16 @@
+device cuda magf epochs 50 amp True std_feat True
+  magf BMCLab 6fold fold0 done
+  magf BMCLab 6fold fold1 done
+  magf BMCLab 6fold fold2 done
+  magf BMCLab 6fold fold3 done
+  magf BMCLab 6fold fold4 done
+  magf BMCLab 6fold fold5 done
+DESC MotionAGFormer BMCLab   6fold  n= 4502 MAE 0.731 RHO 0.285 | foldmean MAE 0.717+-0.118 RHO 0.222+-0.101
+  magf 3DGait 6fold fold0 done
+  magf 3DGait 6fold fold1 done
+  magf 3DGait 6fold fold2 done
+  magf 3DGait 6fold fold3 done
+  magf 3DGait 6fold fold4 done
+  magf 3DGait 6fold fold5 done
+DESC MotionAGFormer 3DGait   6fold  n= 1660 MAE 0.754 RHO 0.141 | foldmean MAE 0.753+-0.044 RHO 0.106+-0.064
+JSON [{"method": "MotionAGFormer", "cohort": "BMCLab", "protocol": "6fold", "mae": 0.7308405041694641, "rho": 0.28535381144248956, "mae_fm": 0.716903438170751, "mae_fs": 0.11750300272745377, "rho_fm": 0.22230221248299756, "rho_fs": 0.10096713441601733, "n": 4502}, {"method": "MotionAGFormer", "cohort": "3DGait", "protocol": "6fold", "mae": 0.7537199854850769, "rho": 0.14055791963719969, "mae_fm": 0.7527725398540497, "mae_fs": 0.04382031304288321, "rho_fm": 0.10615566531155235, "rho_fs": 0.0639603651735553, "n": 1660}]

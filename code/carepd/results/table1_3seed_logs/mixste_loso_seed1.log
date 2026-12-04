@@ -1,0 +1,2 @@
+device cuda mixste loso seed 1
+RESULT mixste      loso   seed1 sev 0.561/0.557/0.340 med 0.524/0.565/0.042 feat 0.556/0.488 n=4502

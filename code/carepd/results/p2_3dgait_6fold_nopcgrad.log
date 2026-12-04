@@ -1,0 +1,17 @@
+  fold 1 ep 10/20 loss 1.8484
+  fold 1 ep 20/20 loss 1.0540
+  fold 2 ep 10/20 loss 1.4360
+  fold 2 ep 20/20 loss 1.1018
+  fold 3 ep 10/20 loss 1.3272
+  fold 3 ep 20/20 loss 1.1374
+  fold 4 ep 10/20 loss 1.4903
+  fold 4 ep 20/20 loss 1.2030
+  fold 5 ep 10/20 loss 1.3872
+  fold 5 ep 20/20 loss 1.0467
+  fold 6 ep 10/20 loss 1.2715
+  fold 6 ep 20/20 loss 1.0786
+=== 3DGait 6fold folds=6 ===
+severity_window {'acc': 0.9789156626506024, 'f1': 0.9779502465585741, 'kappa': 0.9700343547612625}
+severity {'acc': 1.0, 'f1': 1.0, 'kappa': 1.0}
+features_window {'mae': 0.5363282561302185, 'rho': 0.42520808074142996}
+features {'mae': 0.2391483336687088, 'rho': 0.5433087350853947}

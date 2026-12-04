@@ -1,0 +1,1 @@
+RESULT PD-GaM 6fold binary seed0 ep50 | window F1=0.7595 acc=0.7830 k=0.5190 | subject F1=0.8769 acc=0.9000 k=0.7541

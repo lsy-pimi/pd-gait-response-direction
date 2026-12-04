@@ -1,0 +1,4 @@
+BMCLab   6fold  DiffuseGaitNet-adapted 3task sev Acc/F1/k=0.599/0.597/0.401 med Acc/F1/k=0.536/0.590/0.061 feat MAE/rho=0.479/0.526 n=4502
+  saved results/cuda\diffusegaitnet_3task_BMCLab_6fold_seed0.npz
+BMCLab   loso   DiffuseGaitNet-adapted 3task sev Acc/F1/k=0.469/0.465/0.207 med Acc/F1/k=0.561/0.631/0.106 feat MAE/rho=0.517/0.558 n=4502
+  saved results/cuda\diffusegaitnet_3task_BMCLab_loso_seed0.npz

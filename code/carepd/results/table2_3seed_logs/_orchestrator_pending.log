@@ -1,0 +1,10 @@
+2026-12-01 10:01:04 === TABLE2 PENDING START | total=40 pending=38 ===
+2026-12-01 10:01:04 [1/40] [RUN ] enc_PD-GaM_6fold_seed0
+2026-12-01 10:15:35 [1/40] [OK  ] enc_PD-GaM_6fold_seed0 exit=0 871s (14.5min)
+2026-12-01 10:15:35 [2/40] [RUN ] enc_PD-GaM_6fold_seed1
+2026-12-01 10:30:41 [2/40] [OK  ] enc_PD-GaM_6fold_seed1 exit=0 906s (15.1min)
+2026-12-01 10:30:41 [3/40] [RUN ] enc_PD-GaM_6fold_seed2
+2026-12-01 10:45:41 [3/40] [OK  ] enc_PD-GaM_6fold_seed2 exit=0 900s (15.0min)
+2026-12-01 10:45:41 [4/40] [SKIP] mixste_PD-GaM_6fold_seed0
+2026-12-01 10:45:41 [5/40] [SKIP] mixste_PD-GaM_6fold_seed1
+2026-12-01 10:45:41 [6/40] [RUN ] mixste_PD-GaM_6fold_seed2

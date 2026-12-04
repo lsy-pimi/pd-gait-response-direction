@@ -1,0 +1,11 @@
+  --- fold 1 ---
+    ep 10/50 loss 0.9606
+    ep 20/50 loss 0.8641
+    ep 30/50 loss 0.8534
+    ep 40/50 loss 1.0479
+    ep 50/50 loss 0.8801
+    fold 1: 生成 class3 2917 窗（候选 4168，真实 360，目标 3277）
+    fold 1: class3 均值偏差 |Δ|=2.551，真实窗标准差 1.913，合成 3.400
+    fold 1: class3 典型性 合成→真实 208.07 / 真实→真实 6.52（比值 31.89）
+=== probe | aug_frac=0.5 pzdrop=0.0 zsrc=window ===
+  fold1: need={0: 0, 1: 0, 2: 0, 3: 2917} n_real=17605 n_synth=2917

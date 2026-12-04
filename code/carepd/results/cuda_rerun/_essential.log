@@ -1,0 +1,16 @@
+[SKIP] enc_bm_6fold_s1.log
+[RUN] enc_bm_6fold_s2.log
+[DONE] enc_bm_6fold_s2.log exit=0 147s
+[RUN] ours_bm_6fold_s1.log
+[DONE] ours_bm_6fold_s1.log exit=0 247s
+[RUN] ours_bm_6fold_s2.log
+[DONE] ours_bm_6fold_s2.log exit=0 247s
+[RUN] enc_bm_loso_s0.log
+[DONE] enc_bm_loso_s0.log exit=0 446s
+[RUN] ours_bm_loso_s0.log
+[DONE] ours_bm_loso_s0.log exit=0 924s
+[RUN] base_mixste_all.log
+[DONE] base_mixste_all.log exit=0 4031s
+[RUN] base_gaitformer_all.log
+[DONE] base_gaitformer_all.log exit=0 3507s
+ESSENTIAL DONE

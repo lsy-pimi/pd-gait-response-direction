@@ -1,0 +1,2 @@
+device cuda stride30 2
+RESULT stride30     BMCLab   6fold  seed2 sevF1 0.998 medF1 0.997 rho 0.612 n=2444

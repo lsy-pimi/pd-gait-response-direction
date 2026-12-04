@@ -1,0 +1,98 @@
+{
+  "loso_axis": {
+    "n": 16,
+    "cosine_to_full": {
+      "mean": 0.9953,
+      "min": 0.9837,
+      "range": [
+        0.9837,
+        0.9997
+      ]
+    },
+    "top8_rank_rho": {
+      "median": 0.9857,
+      "range": [
+        0.9107,
+        0.9964
+      ]
+    },
+    "heldout_delta_positive_rate": 0.8125
+  },
+  "bootstrap_axis": {
+    "n_boot": 2000,
+    "AUC": {
+      "est": 0.7388,
+      "CI95": [
+        0.625,
+        0.8482
+      ]
+    },
+    "SRM": {
+      "est": 0.86,
+      "CI95": [
+        0.4739,
+        1.322
+      ]
+    },
+    "detection_rate": {
+      "est": 0.8421,
+      "CI95": [
+        0.5789,
+        1.0
+      ]
+    },
+    "top3_abs_weights": {
+      "arm_swing": {
+        "est": 0.8158,
+        "CI95": [
+          0.5766,
+          0.9186
+        ]
+      },
+      "foot_lift": {
+        "est": 0.4286,
+        "CI95": [
+          0.2496,
+          0.601
+        ]
+      },
+      "step_len_mean": {
+        "est": 0.2745,
+        "CI95": [
+          0.1564,
+          0.4063
+        ]
+      }
+    }
+  },
+  "ICC_medication_label": {
+    "type": "ICC(1), one-way random effects; groups = subject; x = binary medication label",
+    "meaning": "between-subject share of label variance; low value → little subject-level clustering",
+    "est": 0.1183,
+    "CI95": [
+      0.0319,
+      0.2316
+    ]
+  },
+  "ICC_axis_walk": {
+    "type": "ICC(1,1), one-way random effects; groups = subject within same medication state; x = walk-level axis score",
+    "ON": {
+      "est": 0.8845,
+      "CI95": [
+        0.7405,
+        0.9368
+      ],
+      "SEM": 0.4426,
+      "mean_walks_per_subject": 18.64
+    },
+    "OFF": {
+      "est": 0.8563,
+      "CI95": [
+        0.7231,
+        0.917
+      ],
+      "SEM": 0.4143,
+      "mean_walks_per_subject": 18.55
+    }
+  }
+}

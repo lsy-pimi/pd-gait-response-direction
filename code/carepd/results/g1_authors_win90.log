@@ -1,0 +1,58 @@
+
+===== seed 0 =====
+window     n= 1519 acc=0.5161 macroF1=0.4819 weightedF1=0.5082 QWK=0.5622 macroF1(0-2)=0.3705
+           per-class F1: c0=0.353(n=357) c1=0.520(n=584) c2=0.601(n=543) c3=0.454(n=35)
+walk_mid   n=  444 acc=0.4640 macroF1=0.4928 weightedF1=0.4505 QWK=0.4962 macroF1(0-2)=0.3365
+           per-class F1: c0=0.384(n=171) c1=0.505(n=176) c2=0.442(n=84) c3=0.640(n=13)
+walk_vote  n=  444 acc=0.4640 macroF1=0.5160 weightedF1=0.4535 QWK=0.5035 macroF1(0-2)=0.3378
+           per-class F1: c0=0.389(n=171) c1=0.498(n=176) c2=0.450(n=84) c3=0.727(n=13)
+walk_mean  n=  444 acc=0.4482 macroF1=0.5135 weightedF1=0.4333 QWK=0.4861 macroF1(0-2)=0.4355
+           per-class F1: c0=0.337(n=171) c1=0.485(n=176) c2=0.470(n=84) c3=0.762(n=13)
+
+===== seed 1 =====
+window     n= 1519 acc=0.6155 macroF1=0.5635 weightedF1=0.6124 QWK=0.7012 macroF1(0-2)=0.4781
+           per-class F1: c0=0.749(n=357) c1=0.573(n=584) c2=0.581(n=543) c3=0.350(n=35)
+walk_mid   n=  444 acc=0.6239 macroF1=0.5718 weightedF1=0.6068 QWK=0.6539 macroF1(0-2)=0.4301
+           per-class F1: c0=0.771(n=171) c1=0.561(n=176) c2=0.371(n=84) c3=0.583(n=13)
+walk_vote  n=  444 acc=0.6464 macroF1=0.6000 weightedF1=0.6326 QWK=0.7128 macroF1(0-2)=0.4522
+           per-class F1: c0=0.806(n=171) c1=0.569(n=176) c2=0.416(n=84) c3=0.609(n=13)
+walk_mean  n=  444 acc=0.6329 macroF1=0.5860 weightedF1=0.6215 QWK=0.7077 macroF1(0-2)=0.4442
+           per-class F1: c0=0.803(n=171) c1=0.550(n=176) c2=0.408(n=84) c3=0.583(n=13)
+
+===== seed 2 =====
+window     n= 1519 acc=0.4799 macroF1=0.4429 weightedF1=0.4825 QWK=0.5897 macroF1(0-2)=0.3586
+           per-class F1: c0=0.418(n=357) c1=0.504(n=584) c2=0.511(n=543) c3=0.339(n=35)
+walk_mid   n=  444 acc=0.5045 macroF1=0.5521 weightedF1=0.5022 QWK=0.5618 macroF1(0-2)=0.3653
+           per-class F1: c0=0.509(n=171) c1=0.505(n=176) c2=0.444(n=84) c3=0.750(n=13)
+walk_vote  n=  444 acc=0.4955 macroF1=0.5391 weightedF1=0.4927 QWK=0.5641 macroF1(0-2)=0.3580
+           per-class F1: c0=0.500(n=171) c1=0.498(n=176) c2=0.431(n=84) c3=0.727(n=13)
+walk_mean  n=  444 acc=0.4595 macroF1=0.5148 weightedF1=0.4513 QWK=0.5328 macroF1(0-2)=0.3336
+           per-class F1: c0=0.409(n=171) c1=0.472(n=176) c2=0.450(n=84) c3=0.727(n=13)
+
+===== seed 3 =====
+window     n= 1519 acc=0.5589 macroF1=0.5286 weightedF1=0.5555 QWK=0.6513 macroF1(0-2)=0.4317
+           per-class F1: c0=0.682(n=357) c1=0.521(n=584) c2=0.520(n=543) c3=0.392(n=35)
+walk_mid   n=  444 acc=0.5923 macroF1=0.5984 weightedF1=0.5789 QWK=0.6287 macroF1(0-2)=0.4082
+           per-class F1: c0=0.721(n=171) c1=0.521(n=176) c2=0.383(n=84) c3=0.769(n=13)
+walk_vote  n=  444 acc=0.5968 macroF1=0.6010 weightedF1=0.5840 QWK=0.6420 macroF1(0-2)=0.4107
+           per-class F1: c0=0.734(n=171) c1=0.524(n=176) c2=0.378(n=84) c3=0.769(n=13)
+walk_mean  n=  444 acc=0.6014 macroF1=0.6127 weightedF1=0.5935 QWK=0.6622 macroF1(0-2)=0.4225
+           per-class F1: c0=0.736(n=171) c1=0.525(n=176) c2=0.421(n=84) c3=0.769(n=13)
+
+===== seed 4 =====
+window     n= 1519 acc=0.5332 macroF1=0.4947 weightedF1=0.5376 QWK=0.6457 macroF1(0-2)=0.4200
+           per-class F1: c0=0.675(n=357) c1=0.522(n=584) c2=0.480(n=543) c3=0.303(n=35)
+walk_mid   n=  444 acc=0.5608 macroF1=0.5744 weightedF1=0.5570 QWK=0.6221 macroF1(0-2)=0.3908
+           per-class F1: c0=0.714(n=171) c1=0.487(n=176) c2=0.356(n=84) c3=0.741(n=13)
+walk_vote  n=  444 acc=0.5923 macroF1=0.5907 weightedF1=0.5869 QWK=0.6498 macroF1(0-2)=0.4140
+           per-class F1: c0=0.736(n=171) c1=0.530(n=176) c2=0.382(n=84) c3=0.714(n=13)
+walk_mean  n=  444 acc=0.5991 macroF1=0.6087 weightedF1=0.5992 QWK=0.6717 macroF1(0-2)=0.4323
+           per-class F1: c0=0.724(n=171) c1=0.536(n=176) c2=0.462(n=84) c3=0.714(n=13)
+
+===== 汇总（多种子均值 ± SD，括号内为 min–max）=====
+window     macroF1=0.5023±0.0411 (0.443–0.563)  weightedF1=0.5392  acc=0.5408  QWK=0.630  c3F1=0.367
+walk_mid   macroF1=0.5579±0.0357 (0.493–0.598)  weightedF1=0.5391  acc=0.5491  QWK=0.593  c3F1=0.697
+walk_vote  macroF1=0.5693±0.0351 (0.516–0.601)  weightedF1=0.5499  acc=0.5590  QWK=0.614  c3F1=0.709
+walk_mean  macroF1=0.5671±0.0442 (0.513–0.613)  weightedF1=0.5398  acc=0.5482  QWK=0.612  c3F1=0.711
+
+saved <repo>\code\carepd\results\g1_authors_check_win90.json

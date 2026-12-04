@@ -1,0 +1,36 @@
+  fold 1 ep 10/50 loss 0.9056
+  fold 1 ep 20/50 loss 0.8354
+  fold 1 ep 30/50 loss 1.0776
+  fold 1 ep 40/50 loss 0.8535
+  fold 1 ep 50/50 loss 0.7976
+  fold 2 ep 10/50 loss 0.9209
+  fold 2 ep 20/50 loss 0.8572
+  fold 2 ep 30/50 loss 0.8477
+  fold 2 ep 40/50 loss 0.9251
+  fold 2 ep 50/50 loss 0.8315
+  fold 3 ep 10/50 loss 0.9495
+  fold 3 ep 20/50 loss 0.8482
+  fold 3 ep 30/50 loss 0.8281
+  fold 3 ep 40/50 loss 0.8282
+  fold 3 ep 50/50 loss 0.8170
+  fold 4 ep 10/50 loss 0.9985
+  fold 4 ep 20/50 loss 0.8611
+  fold 4 ep 30/50 loss 0.8159
+  fold 4 ep 40/50 loss 0.8343
+  fold 4 ep 50/50 loss 0.8060
+  fold 5 ep 10/50 loss 0.8690
+  fold 5 ep 20/50 loss 0.8541
+  fold 5 ep 30/50 loss 0.8403
+  fold 5 ep 40/50 loss 0.8316
+  fold 5 ep 50/50 loss 0.9435
+  fold 6 ep 10/50 loss 0.9141
+  fold 6 ep 20/50 loss 0.8975
+  fold 6 ep 30/50 loss 0.9591
+  fold 6 ep 40/50 loss 0.8034
+  fold 6 ep 50/50 loss 0.8363
+=== BMCLab 6fold folds=6 ===
+severity_window {'acc': 0.9966681474900044, 'f1': 0.996558183289431, 'kappa': 0.9949940811848393}
+severity {'acc': 1.0, 'f1': 1.0, 'kappa': 1.0}
+medication_window {'acc': 0.4007107952021324, 'f1': 0.39669051878354206, 'kappa': -0.19407828832206708}
+medication {'acc': 0.391304347826087, 'f1': 0.4166666666666667, 'kappa': -0.08783783783783772}
+features_window {'mae': 0.9421536922454834, 'rho': -0.013416768080397577}

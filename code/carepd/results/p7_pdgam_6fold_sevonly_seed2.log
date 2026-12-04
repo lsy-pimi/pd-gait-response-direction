@@ -1,0 +1,10 @@
+  fold 1 ep 10/15 loss 1.2956
+  fold 2 ep 10/15 loss 1.2167
+  fold 3 ep 10/15 loss 1.1844
+  fold 4 ep 10/15 loss 1.1260
+  fold 5 ep 10/15 loss 1.3825
+  fold 6 ep 10/15 loss 1.2660
+=== PD-GaM 6fold folds=6 ===
+severity_window {'acc': 0.8321410829607551, 'f1': 0.8725386672689665, 'kappa': 0.7497674876492817}
+severity {'acc': 0.9, 'f1': 0.9044444444444445, 'kappa': 0.8477157360406091}
+features_window {'mae': 0.8510423898696899, 'rho': -0.048481648601597135}

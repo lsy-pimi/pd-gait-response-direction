@@ -1,0 +1,33 @@
+
+=== win15: WIN=15 HOP=15 ===
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+BMCLab windows 5283 -> <repo>\data\CARE-PD\processed\BMCLab.npz
+   severity {0: 1758, 1: 1742, 2: 1783}
+   medication {0: 2537, 1: 2746}
+   fo {0: 2528, 1: 2755}
+  saved <repo>\data\CARE-PD\processed\BMCLab_win15.npz windows=5283 shape=(5283, 15, 17, 3)
+
+=== win45: WIN=45 HOP=15 ===
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+BMCLab windows 3721 -> <repo>\data\CARE-PD\processed\BMCLab.npz
+   severity {0: 1076, 1: 1190, 2: 1455}
+   medication {0: 1717, 1: 2004}
+   fo {0: 1624, 1: 2097}
+  saved <repo>\data\CARE-PD\processed\BMCLab_win45.npz windows=3721 shape=(3721, 45, 17, 3)
+
+=== win60: WIN=60 HOP=15 ===
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+BMCLab windows 2944 -> <repo>\data\CARE-PD\processed\BMCLab.npz
+   severity {0: 738, 1: 914, 2: 1292}
+   medication {0: 1311, 1: 1633}
+   fo {0: 1174, 1: 1770}
+  saved <repo>\data\CARE-PD\processed\BMCLab_win60.npz windows=2944 shape=(2944, 60, 17, 3)
+
+=== stride30: WIN=30 HOP=30 ===
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+BMCLab windows 2444 -> <repo>\data\CARE-PD\processed\BMCLab.npz
+   severity {0: 789, 1: 806, 2: 849}
+   medication {0: 1158, 1: 1286}
+   fo {0: 1155, 1: 1289}
+  saved <repo>\data\CARE-PD\processed\BMCLab_stride30.npz windows=2444 shape=(2444, 30, 17, 3)
+ALL DONE

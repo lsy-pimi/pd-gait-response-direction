@@ -1,0 +1,4 @@
+BMCLab   6fold  sev MixSTE sev win F1 0.557 acc 0.562 κ 0.342
+PD-GaM   6fold  sev MixSTE sev win F1 0.460 acc 0.608 κ 0.408
+3DGait   6fold  sev MixSTE sev win F1 0.249 acc 0.343 κ 0.000
+BMCLab   loso   sev MixSTE sev win F1 0.559 acc 0.567 κ 0.350

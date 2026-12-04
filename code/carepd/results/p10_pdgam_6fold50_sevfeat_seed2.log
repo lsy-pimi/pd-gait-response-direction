@@ -1,0 +1,34 @@
+  fold 1 ep 10/50 loss 1.3898
+  fold 1 ep 20/50 loss 1.2302
+  fold 1 ep 30/50 loss 1.1295
+  fold 1 ep 40/50 loss 1.1634
+  fold 1 ep 50/50 loss 0.9068
+  fold 2 ep 10/50 loss 1.4112
+  fold 2 ep 20/50 loss 1.2312
+  fold 2 ep 30/50 loss 1.0308
+  fold 2 ep 40/50 loss 1.0195
+  fold 2 ep 50/50 loss 1.0594
+  fold 3 ep 10/50 loss 1.3938
+  fold 3 ep 20/50 loss 1.2000
+  fold 3 ep 30/50 loss 1.2199
+  fold 3 ep 40/50 loss 0.9440
+  fold 3 ep 50/50 loss 1.1332
+  fold 4 ep 10/50 loss 1.0958
+  fold 4 ep 20/50 loss 1.2136
+  fold 4 ep 30/50 loss 1.0963
+  fold 4 ep 40/50 loss 1.0871
+  fold 4 ep 50/50 loss 0.9493
+  fold 5 ep 10/50 loss 1.1969
+  fold 5 ep 20/50 loss 1.0878
+  fold 5 ep 30/50 loss 1.2511
+  fold 5 ep 40/50 loss 1.1601
+  fold 5 ep 50/50 loss 0.9679
+  fold 6 ep 10/50 loss 1.4328
+  fold 6 ep 20/50 loss 1.4106
+  fold 6 ep 30/50 loss 1.0199
+  fold 6 ep 40/50 loss 1.1354
+  fold 6 ep 50/50 loss 1.0853
+=== PD-GaM 6fold folds=6 ===
+severity_window {'acc': 0.9571783407848982, 'f1': 0.9668789672153533, 'kappa': 0.9362988757135524}
+severity {'acc': 0.9, 'f1': 0.8898550724637682, 'kappa': 0.8477157360406091}
+features_window {'mae': 0.30983585119247437, 'rho': 0.6532070512511913}

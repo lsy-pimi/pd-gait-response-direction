@@ -1,0 +1,2 @@
+device cuda heads1 1
+RESULT heads1       BMCLab   6fold  seed1 sevF1 0.986 medF1 0.963 rho 0.609 n=4502

@@ -1,0 +1,4 @@
+BMCLab   6fold  tcn       sev win F1 0.521 acc 0.526 κ 0.291
+BMCLab   6fold  tcn_diff  sev win F1 0.495 acc 0.504 κ 0.258
+PD-GaM   6fold  tcn       sev win F1 0.244 acc 0.326 κ -0.005
+PD-GaM   6fold  tcn_diff  sev win F1 0.218 acc 0.307 κ -0.047

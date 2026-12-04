@@ -1,0 +1,30 @@
+  fold 1 ep 10/12 loss 1.2108
+  fold 2 ep 10/12 loss 1.2714
+  fold 3 ep 10/12 loss 1.5445
+  fold 4 ep 10/12 loss 1.2122
+  fold 5 ep 10/12 loss 1.9970
+  fold 6 ep 10/12 loss 1.0586
+  fold 7 ep 10/12 loss 1.2953
+  fold 8 ep 10/12 loss 1.2146
+  fold 9 ep 10/12 loss 1.1237
+  fold 10 ep 10/12 loss 1.4170
+  fold 11 ep 10/12 loss 1.4219
+  fold 12 ep 10/12 loss 1.6993
+  fold 13 ep 10/12 loss 1.2546
+  fold 14 ep 10/12 loss 1.2202
+  fold 15 ep 10/12 loss 1.2114
+  fold 16 ep 10/12 loss 1.2961
+  fold 17 ep 10/12 loss 1.0690
+  fold 18 ep 10/12 loss 1.3149
+  fold 19 ep 10/12 loss 1.0874
+  fold 20 ep 10/12 loss 1.1098
+  fold 21 ep 10/12 loss 1.1873
+  fold 22 ep 10/12 loss 1.1076
+  fold 23 ep 10/12 loss 1.2976
+=== BMCLab loso folds=23 ===
+severity_window {'acc': 0.9800088849400267, 'f1': 0.9799942704279551, 'kappa': 0.9699698542339481}
+severity {'acc': 0.9130434782608695, 'f1': 0.9141414141414143, 'kappa': 0.8658892128279884}
+medication_window {'acc': 0.9535761883607285, 'f1': 0.9555224515854437, 'kappa': 0.9069862112093261}
+medication {'acc': 0.8260869565217391, 'f1': 0.8666666666666667, 'kappa': 0.6198347107438017}
+features_window {'mae': 0.4584580361843109, 'rho': 0.5760843583803774}
+features {'mae': 0.17527712881565094, 'rho': 0.7214756258234519}

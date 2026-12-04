@@ -1,0 +1,2 @@
+device cuda rf 6fold seed 2
+RESULT rf          6fold  seed2 sev 0.657/0.656/0.485 med 0.589/0.607/0.177 feat 0.485/0.558 n=4502

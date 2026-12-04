@@ -1,0 +1,11 @@
+<python-env>\Lib\site-packages\pandas\core\computation\expressions.py:23: UserWarning: Pandas requires version '2.10.2' or newer of 'numexpr' (version '2.8.4' currently installed).
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+<python-env>\Lib\site-packages\pandas\core\arrays\masked.py:56: UserWarning: Pandas requires version '1.4.2' or newer of 'bottleneck' (version '1.3.5' currently installed).
+  from pandas.core import (
+[轴] 推导受试者 16，与 p5 日志一致
+[LOSO 轴] cos 与全轴 0.995 (range 0.984–1.000); top8 秩相关中位 0.986; 留出 Δ 正向率 81.2%
+[Bootstrap 轴] AUC 0.739 [0.625, 0.8482]; SRM 0.860 [0.4739, 1.322]; 检出率 84.2% [0.5789, 1.0]
+[ICC 服药标签] ICC(1)=0.118 [0.0319, 0.2316]
+[ICC 轴 ON] ICC(1,1)=0.884 [0.7405, 0.9368]
+[ICC 轴 OFF] ICC(1,1)=0.856 [0.7231, 0.917]
+saved results/axis_stability_iccci.json

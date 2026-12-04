@@ -1,0 +1,166 @@
+{
+  "note": "19 对 BMCLab 配对受试者；段均值->受试者-状态均值；SRM 为 ON-OFF 差的均值/SD；检出率按各描述量 ON-OFF 差的总体符号方向计；AUC 已按该符号对齐（ON 为正类）",
+  "n_pairs": 19,
+  "rows": [
+    {
+      "name": "foot_lift",
+      "srm": 0.859,
+      "abs_srm": 0.859,
+      "direction": "ON高",
+      "detect_rate": 0.789,
+      "n": 19,
+      "auc_mean": 0.746,
+      "auc_sd": 0.232
+    },
+    {
+      "name": "direction(合成方向)",
+      "srm": 0.839,
+      "abs_srm": 0.839,
+      "direction": "ON高",
+      "detect_rate": 0.789,
+      "n": 19,
+      "auc_mean": 0.739,
+      "auc_sd": 0.212
+    },
+    {
+      "name": "arm_swing",
+      "srm": 0.771,
+      "abs_srm": 0.771,
+      "direction": "ON高",
+      "detect_rate": 0.842,
+      "n": 19,
+      "auc_mean": 0.779,
+      "auc_sd": 0.257
+    },
+    {
+      "name": "step_len_mean",
+      "srm": 0.383,
+      "abs_srm": 0.383,
+      "direction": "ON高",
+      "detect_rate": 0.684,
+      "n": 19,
+      "auc_mean": 0.661,
+      "auc_sd": 0.214
+    },
+    {
+      "name": "stoop",
+      "srm": 0.347,
+      "abs_srm": 0.347,
+      "direction": "ON高",
+      "detect_rate": 0.579,
+      "n": 19,
+      "auc_mean": 0.585,
+      "auc_sd": 0.314
+    },
+    {
+      "name": "eMoS_std",
+      "srm": -0.189,
+      "abs_srm": 0.189,
+      "direction": "ON低",
+      "detect_rate": 0.632,
+      "n": 19,
+      "auc_mean": 0.543,
+      "auc_sd": 0.148
+    },
+    {
+      "name": "cadence",
+      "srm": 0.136,
+      "abs_srm": 0.136,
+      "direction": "ON高",
+      "detect_rate": 0.526,
+      "n": 19,
+      "auc_mean": 0.534,
+      "auc_sd": 0.195
+    },
+    {
+      "name": "eMoS_min",
+      "srm": -0.121,
+      "abs_srm": 0.121,
+      "direction": "ON低",
+      "detect_rate": 0.474,
+      "n": 19,
+      "auc_mean": 0.489,
+      "auc_sd": 0.173
+    },
+    {
+      "name": "step_asym",
+      "srm": 0.106,
+      "abs_srm": 0.106,
+      "direction": "ON高",
+      "detect_rate": 0.579,
+      "n": 19,
+      "auc_mean": 0.655,
+      "auc_sd": 0.208
+    },
+    {
+      "name": "step_len_std",
+      "srm": 0.084,
+      "abs_srm": 0.084,
+      "direction": "ON高",
+      "detect_rate": 0.053,
+      "n": 19,
+      "auc_mean": 0.499,
+      "auc_sd": 0.004
+    },
+    {
+      "name": "step_w_mean",
+      "srm": 0.06,
+      "abs_srm": 0.06,
+      "direction": "ON高",
+      "detect_rate": 0.474,
+      "n": 19,
+      "auc_mean": 0.484,
+      "auc_sd": 0.162
+    },
+    {
+      "name": "step_time",
+      "srm": 0.054,
+      "abs_srm": 0.054,
+      "direction": "ON高",
+      "detect_rate": 0.579,
+      "n": 19,
+      "auc_mean": 0.491,
+      "auc_sd": 0.071
+    },
+    {
+      "name": "step_w_std",
+      "srm": -0.035,
+      "abs_srm": 0.035,
+      "direction": "ON低",
+      "detect_rate": 0.632,
+      "n": 19,
+      "auc_mean": 0.499,
+      "auc_sd": 0.097
+    },
+    {
+      "name": "head_range",
+      "srm": 0.033,
+      "abs_srm": 0.033,
+      "direction": "ON高",
+      "detect_rate": 0.526,
+      "n": 19,
+      "auc_mean": 0.511,
+      "auc_sd": 0.244
+    },
+    {
+      "name": "speed",
+      "srm": 0.0,
+      "abs_srm": 0.0,
+      "direction": "ON高",
+      "detect_rate": 0.0,
+      "n": 19,
+      "auc_mean": 0.5,
+      "auc_sd": 0.0
+    },
+    {
+      "name": "stride_cv",
+      "srm": 0.0,
+      "abs_srm": 0.0,
+      "direction": "ON高",
+      "detect_rate": 0.0,
+      "n": 19,
+      "auc_mean": 0.5,
+      "auc_sd": 0.0
+    }
+  ]
+}

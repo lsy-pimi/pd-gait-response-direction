@@ -1,0 +1,2 @@
+device cuda win15 1
+RESULT win15        BMCLab   6fold  seed1 sevF1 0.994 medF1 0.989 rho 0.389 n=5283

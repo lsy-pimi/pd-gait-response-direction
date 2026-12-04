@@ -1,0 +1,2 @@
+device cuda diff500 1
+RESULT diff500      BMCLab   6fold  seed1 sevF1 0.996 medF1 0.987 rho 0.645 n=4502

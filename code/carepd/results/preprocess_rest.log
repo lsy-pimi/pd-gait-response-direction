@@ -1,0 +1,22 @@
+<repo>\code\carepd\preprocess_carepd.py:31: DeprecationWarning: numpy.core.numeric is deprecated and has been renamed to numpy._core.numeric. The numpy._core namespace contains private NumPy internals and its use is discouraged, as NumPy internals can change without warning in any release. In practice, most real-world usage of numpy.core is to access functionality in the public NumPy API. If that is the case, use the public NumPy API. If not, you are using NumPy internals. If you would still like to access an internal attribute, use numpy._core.numeric._frombuffer.
+  return pickle.load(f)
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+3DGait windows 1660 -> <repo>\data\CARE-PD\processed\3DGait.npz
+   severity {0: 307, 1: 723, 2: 310, 3: 320}
+   medication {-1: 1660}
+   fo {-1: 1660}
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+T-SDU-PD windows 5418 -> <repo>\data\CARE-PD\processed\T-SDU-PD.npz
+   severity {0: 1029, 1: 1567, 2: 2822}
+   medication {-1: 5418}
+   fo {-1: 5418}
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+E-LC windows 24073 -> <repo>\data\CARE-PD\processed\E-LC.npz
+   severity {-1: 24073}
+   medication {0: 15394, 1: 8679}
+   fo {0: 6737, 1: 17336}
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+KUL-DT-T windows 6665 -> <repo>\data\CARE-PD\processed\KUL-DT-T.npz
+   severity {-1: 6665}
+   medication {-1: 6665}
+   fo {0: 3226, 1: 3439}

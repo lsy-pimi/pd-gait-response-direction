@@ -1,0 +1,2 @@
+device cuda layers1 0
+RESULT layers1      BMCLab   6fold  seed0 sevF1 0.997 medF1 0.991 rho 0.636 n=4502

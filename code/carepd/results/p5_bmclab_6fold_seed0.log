@@ -1,0 +1,14 @@
+  fold 1 ep 10/15 loss 1.4700
+  fold 2 ep 10/15 loss 1.2771
+  fold 3 ep 10/15 loss 1.0741
+  fold 4 ep 10/15 loss 1.5463
+  fold 5 ep 10/15 loss 1.1519
+  fold 6 ep 10/15 loss 1.0995
+=== BMCLab 6fold folds=6 ===
+severity_window {'acc': 0.9826743669480231, 'f1': 0.9826086387727427, 'kappa': 0.9739657850351232}
+severity {'acc': 0.9565217391304348, 'f1': 0.9538239538239538, 'kappa': 0.9323529411764706}
+medication_window {'acc': 0.9651266103953798, 'f1': 0.967175412920761, 'kappa': 0.9299842120893513}
+medication {'acc': 0.9565217391304348, 'f1': 0.9696969696969697, 'kappa': 0.8930232558139535}
+features_window {'mae': 0.4225310683250427, 'rho': 0.5859989224485275}
+saved preds <repo>\code\carepd\results\preds_BMCLab_6fold_seed0.npz
+features {'mae': 0.16318123042583466, 'rho': 0.7092226613965745}

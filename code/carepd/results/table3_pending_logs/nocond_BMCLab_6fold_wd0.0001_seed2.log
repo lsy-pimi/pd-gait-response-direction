@@ -1,0 +1,2 @@
+device cuda nocond 2
+RESULT nocond       BMCLab   6fold  seed2 sevF1 0.999 medF1 0.990 rho 0.661 n=4502

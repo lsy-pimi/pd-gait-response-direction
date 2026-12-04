@@ -1,0 +1,86 @@
+  BMCLab 6fold sev fold 1 done
+  BMCLab 6fold sev fold 2 done
+  BMCLab 6fold sev fold 3 done
+  BMCLab 6fold sev fold 4 done
+  BMCLab 6fold sev fold 5 done
+  BMCLab 6fold sev fold 6 done
+BMCLab   6fold  sev folds=6  win Acc 0.572 F1 0.569 k 0.357 | subj Acc 0.565 F1 0.579 k 0.343
+  BMCLab 6fold med fold 1 done
+  BMCLab 6fold med fold 2 done
+  BMCLab 6fold med fold 3 done
+  BMCLab 6fold med fold 4 done
+  BMCLab 6fold med fold 5 done
+  BMCLab 6fold med fold 6 done
+BMCLab   6fold  med folds=6  win Acc 0.564 F1 0.592 k 0.123 | subj Acc 0.522 F1 0.593 k 0.059
+  3DGait 6fold sev fold 1 done
+  3DGait 6fold sev fold 2 done
+  3DGait 6fold sev fold 3 done
+  3DGait 6fold sev fold 4 done
+  3DGait 6fold sev fold 5 done
+  3DGait 6fold sev fold 6 done
+3DGait   6fold  sev folds=6  win Acc 0.289 F1 0.245 k -0.041 | subj Acc 0.326 F1 0.267 k -0.005
+  PD-GaM 6fold sev fold 1 done
+  PD-GaM 6fold sev fold 2 done
+  PD-GaM 6fold sev fold 3 done
+  PD-GaM 6fold sev fold 4 done
+  PD-GaM 6fold sev fold 5 done
+  PD-GaM 6fold sev fold 6 done
+PD-GaM   6fold  sev folds=6  win Acc 0.612 F1 0.537 k 0.420 | subj Acc 0.800 F1 0.807 k 0.694
+  BMCLab loso sev fold 1 done
+  BMCLab loso sev fold 2 done
+  BMCLab loso sev fold 3 done
+  BMCLab loso sev fold 4 done
+  BMCLab loso sev fold 5 done
+  BMCLab loso sev fold 6 done
+  BMCLab loso sev fold 7 done
+  BMCLab loso sev fold 8 done
+  BMCLab loso sev fold 9 done
+  BMCLab loso sev fold 10 done
+  BMCLab loso sev fold 11 done
+  BMCLab loso sev fold 12 done
+  BMCLab loso sev fold 13 done
+  BMCLab loso sev fold 14 done
+  BMCLab loso sev fold 15 done
+  BMCLab loso sev fold 16 done
+  BMCLab loso sev fold 17 done
+  BMCLab loso sev fold 18 done
+  BMCLab loso sev fold 19 done
+  BMCLab loso sev fold 20 done
+  BMCLab loso sev fold 21 done
+  BMCLab loso sev fold 22 done
+  BMCLab loso sev fold 23 done
+BMCLab   loso   sev folds=23  win Acc 0.570 F1 0.565 k 0.354 | subj Acc 0.652 F1 0.655 k 0.482
+  BMCLab loso med fold 1 done
+  BMCLab loso med fold 2 done
+  BMCLab loso med fold 3 done
+  BMCLab loso med fold 4 done
+  BMCLab loso med fold 5 done
+  BMCLab loso med fold 6 done
+  BMCLab loso med fold 7 done
+  BMCLab loso med fold 8 done
+  BMCLab loso med fold 9 done
+  BMCLab loso med fold 10 done
+  BMCLab loso med fold 11 done
+  BMCLab loso med fold 12 done
+  BMCLab loso med fold 13 done
+  BMCLab loso med fold 14 done
+  BMCLab loso med fold 15 done
+  BMCLab loso med fold 16 done
+  BMCLab loso med fold 17 done
+  BMCLab loso med fold 18 done
+  BMCLab loso med fold 19 done
+  BMCLab loso med fold 20 done
+  BMCLab loso med fold 21 done
+  BMCLab loso med fold 22 done
+  BMCLab loso med fold 23 done
+BMCLab   loso   med folds=23  win Acc 0.560 F1 0.600 k 0.113 | subj Acc 0.522 F1 0.593 k 0.059
+
+=== MotionAGFormer 基线汇总（窗级） ===
+| Cohort | Protocol | Task | Acc | F1 | kappa |
+|---|---|---|---:|---:|---:|
+| BMCLab | 6fold | sev | 0.572 | 0.569 | 0.357 |
+| BMCLab | 6fold | med | 0.564 | 0.592 | 0.123 |
+| 3DGait | 6fold | sev | 0.289 | 0.245 | -0.041 |
+| PD-GaM | 6fold | sev | 0.612 | 0.537 | 0.420 |
+| BMCLab | loso | sev | 0.570 | 0.565 | 0.354 |
+| BMCLab | loso | med | 0.560 | 0.600 | 0.113 |

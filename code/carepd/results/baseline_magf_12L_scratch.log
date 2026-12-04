@@ -1,0 +1,3 @@
+  loaded 0 tensors, missing 0 (qkv/layer_scale)
+RESULT BMCLab 6fold sev win F1 0.102 acc 0.129 kappa -0.487
+RESULT BMCLab 6fold med win F1 0.345

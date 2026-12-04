@@ -1,0 +1,2 @@
+device cuda reg 1
+RESULT reg          BMCLab   6fold  seed1 sevF1 0.997 medF1 0.995 rho 0.650 n=4502

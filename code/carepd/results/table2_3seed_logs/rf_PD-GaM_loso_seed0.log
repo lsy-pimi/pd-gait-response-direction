@@ -1,0 +1,2 @@
+device cuda rf PD-GaM loso seed 0
+RESULT rf             PD-GaM   loso   seed0 sevAcc 0.644 medAcc — n=20130

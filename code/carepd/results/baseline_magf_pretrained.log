@@ -1,0 +1,8 @@
+device cuda
+  loaded 657 tensors, missing 120 (qkv/layer_scale)
+RESULT BMCLab 6fold sev win F1 0.118 acc 0.125 kappa -0.442
+RESULT BMCLab 6fold med win F1 0.403
+  loaded 657 tensors, missing 120 (qkv/layer_scale)
+RESULT PD-GaM 6fold sev win F1 0.210 acc 0.342 kappa -0.075
+  loaded 657 tensors, missing 120 (qkv/layer_scale)
+RESULT 3DGait 6fold sev win F1 0.152 acc 0.436 kappa 0.000

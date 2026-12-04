@@ -1,0 +1,280 @@
+device cuda gaitformer epochs 50 amp True std_feat True
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer BMCLab 6fold fold0 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer BMCLab 6fold fold1 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer BMCLab 6fold fold2 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer BMCLab 6fold fold3 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer BMCLab 6fold fold4 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer BMCLab 6fold fold5 done
+DESC GaitForeMer    BMCLab   6fold  n= 4502 MAE 0.523 RHO 0.613 | foldmean MAE 0.507+-0.116 RHO 0.592+-0.048
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer 3DGait 6fold fold0 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer 3DGait 6fold fold1 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer 3DGait 6fold fold2 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer 3DGait 6fold fold3 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer 3DGait 6fold fold4 done
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  gaitformer 3DGait 6fold fold5 done
+DESC GaitForeMer    3DGait   6fold  n= 1660 MAE 0.683 RHO 0.387 | foldmean MAE 0.681+-0.057 RHO 0.398+-0.068
+JSON [{"method": "GaitForeMer", "cohort": "BMCLab", "protocol": "6fold", "mae": 0.5229043364524841, "rho": 0.6132894738469602, "mae_fm": 0.5069951017697653, "mae_fs": 0.1155085799498499, "rho_fm": 0.591687645582286, "rho_fs": 0.04805126944184315, "n": 4502}, {"method": "GaitForeMer", "cohort": "3DGait", "protocol": "6fold", "mae": 0.6826141476631165, "rho": 0.3873489867923772, "mae_fm": 0.6806880235671997, "mae_fs": 0.056591582905835915, "rho_fm": 0.39788902227844675, "rho_fs": 0.06786221533117931, "n": 1660}]

@@ -1,0 +1,2 @@
+device cuda mixste 6fold seed 1
+RESULT mixste      6fold  seed1 sev 0.605/0.603/0.408 med 0.524/0.544/0.047 feat 0.515/0.478 n=4502

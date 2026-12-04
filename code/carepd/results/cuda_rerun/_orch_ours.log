@@ -1,0 +1,9 @@
+======================================================================
+[RUN] ours_bm_6fold_s0 -u <repo>\code\carepd\train_p1.py --cohorts BMCLab --folds 6fold --epochs 50 --seed 0
+[DONE] ours_bm_6fold_s0 exit=0 834s
+    === BMCLab 6fold folds=6 ===
+    severity_window {'acc': 0.9975566414926699, 'f1': 0.9974858486717065, 'kappa': 0.9963289727313438}
+    medication_window {'acc': 0.9937805419813416, 'f1': 0.9941176470588236, 'kappa': 0.9875201593541878}
+    features_window {'mae': 0.33442458510398865, 'rho': 0.6678980968048182}
+======================================================================
+[RUN] ours_bm_6fold_s1 -u <repo>\code\carepd\train_p1.py --cohorts BMCLab --folds 6fold --epochs 50 --seed 1

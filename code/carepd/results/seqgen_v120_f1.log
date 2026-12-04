@@ -1,0 +1,138 @@
+  --- fold 1 (gen) ---
+    ep  1 l_diff=0.6748
+    ep  2 l_diff=0.5735
+    ep  3 l_diff=0.5301
+    ep  4 l_diff=0.4927
+    ep  5 l_diff=0.4633
+    ep  6 l_diff=0.4379
+    ep  7 l_diff=0.4383
+    ep  8 l_diff=0.4300
+    ep  9 l_diff=0.4350
+    ep 10 l_diff=0.4256
+    ep 11 l_diff=0.4193
+    ep 12 l_diff=0.4268
+    ep 13 l_diff=0.4121
+    ep 14 l_diff=0.4139
+    ep 15 l_diff=0.4124
+    ep 15 recon=  53.70 typical=  50.78 NN= 8.34 recon/NN=  6.44 [fail]
+    ep 16 l_diff=0.4099
+    ep 17 l_diff=0.4057
+    ep 18 l_diff=0.4082
+    ep 19 l_diff=0.4056
+    ep 20 l_diff=0.3980
+    ep 21 l_diff=0.3930
+    ep 22 l_diff=0.3904
+    ep 23 l_diff=0.3951
+    ep 24 l_diff=0.3919
+    ep 25 l_diff=0.3873
+    ep 26 l_diff=0.3916
+    ep 27 l_diff=0.3943
+    ep 28 l_diff=0.3936
+    ep 29 l_diff=0.3946
+    ep 30 l_diff=0.3878
+    ep 30 recon=  54.58 typical=  51.33 NN= 8.34 recon/NN=  6.55 [fail]
+    ep 31 l_diff=0.3892
+    ep 32 l_diff=0.3891
+    ep 33 l_diff=0.3771
+    ep 34 l_diff=0.3876
+    ep 35 l_diff=0.3837
+    ep 36 l_diff=0.3905
+    ep 37 l_diff=0.3905
+    ep 38 l_diff=0.3826
+    ep 39 l_diff=0.3805
+    ep 40 l_diff=0.3877
+    ep 41 l_diff=0.3818
+    ep 42 l_diff=0.3792
+    ep 43 l_diff=0.3882
+    ep 44 l_diff=0.3875
+    ep 45 l_diff=0.3859
+    ep 45 recon=  53.09 typical=  50.95 NN= 8.34 recon/NN=  6.37 [fail]
+    ep 46 l_diff=0.3796
+    ep 47 l_diff=0.3728
+    ep 48 l_diff=0.3752
+    ep 49 l_diff=0.3928
+    ep 50 l_diff=0.3725
+    ep 51 l_diff=0.3717
+    ep 52 l_diff=0.3761
+    ep 53 l_diff=0.3728
+    ep 54 l_diff=0.3735
+    ep 55 l_diff=0.3752
+    ep 56 l_diff=0.3762
+    ep 57 l_diff=0.3775
+    ep 58 l_diff=0.3877
+    ep 59 l_diff=0.3782
+    ep 60 l_diff=0.3660
+    ep 60 recon=  53.51 typical=  55.25 NN= 8.34 recon/NN=  6.42 [fail]
+    ep 61 l_diff=0.3689
+    ep 62 l_diff=0.3816
+    ep 63 l_diff=0.3718
+    ep 64 l_diff=0.3768
+    ep 65 l_diff=0.4190
+    ep 66 l_diff=0.3788
+    ep 67 l_diff=0.3760
+    ep 68 l_diff=0.3676
+    ep 69 l_diff=0.3721
+    ep 70 l_diff=0.3746
+    ep 71 l_diff=0.3713
+    ep 72 l_diff=0.3707
+    ep 73 l_diff=0.3665
+    ep 74 l_diff=0.3679
+    ep 75 l_diff=0.3725
+    ep 75 recon=  55.12 typical=  48.57 NN= 8.34 recon/NN=  6.61 [fail]
+    ep 76 l_diff=0.3723
+    ep 77 l_diff=0.3666
+    ep 78 l_diff=0.3661
+    ep 79 l_diff=0.3653
+    ep 80 l_diff=0.3714
+    ep 81 l_diff=0.3701
+    ep 82 l_diff=0.3645
+    ep 83 l_diff=0.3759
+    ep 84 l_diff=0.3690
+    ep 85 l_diff=0.3673
+    ep 86 l_diff=0.3710
+    ep 87 l_diff=0.3668
+    ep 88 l_diff=0.3625
+    ep 89 l_diff=0.3668
+    ep 90 l_diff=0.3727
+    ep 90 recon=  54.51 typical=  53.48 NN= 8.34 recon/NN=  6.54 [fail]
+    ep 91 l_diff=0.3641
+    ep 92 l_diff=0.3670
+    ep 93 l_diff=0.3660
+    ep 94 l_diff=0.3624
+    ep 95 l_diff=0.3599
+    ep 96 l_diff=0.3670
+    ep 97 l_diff=0.3704
+    ep 98 l_diff=0.3689
+    ep 99 l_diff=0.3639
+    ep100 l_diff=0.3610
+    ep101 l_diff=0.3597
+    ep102 l_diff=0.3631
+    ep103 l_diff=0.3607
+    ep104 l_diff=0.3670
+    ep105 l_diff=0.3654
+    ep105 recon=  55.23 typical=  51.29 NN= 8.34 recon/NN=  6.62 [fail]
+    ep106 l_diff=0.3603
+    ep107 l_diff=1.0608
+    ep108 l_diff=0.3591
+    ep109 l_diff=0.3607
+    ep110 l_diff=0.3654
+    ep111 l_diff=0.3562
+    ep112 l_diff=0.3599
+    ep113 l_diff=0.3636
+    ep114 l_diff=0.3733
+    ep115 l_diff=0.3632
+    ep116 l_diff=0.3624
+    ep117 l_diff=0.3653
+    ep118 l_diff=0.3598
+    ep119 l_diff=0.3557
+    ep120 l_diff=0.3620
+    ep120 recon=  57.06 typical=  54.26 NN= 8.34 recon/NN=  6.84 [fail]
+    [diag] 单步 x0 还原（给定真实 z+类码）
+      t=  50  ||x0h-x0||=  23.12  rms(x0h)= 1.54  rms(x0)= 2.34
+      t= 200  ||x0h-x0||=  33.19  rms(x0h)= 1.59  rms(x0)= 2.34
+      t= 400  ||x0h-x0||=  32.48  rms(x0h)= 1.54  rms(x0)= 2.34
+      t= 600  ||x0h-x0||=  28.52  rms(x0h)= 1.49  rms(x0)= 2.34
+      t= 800  ||x0h-x0||=  28.15  rms(x0h)= 1.46  rms(x0)= 2.34
+      t= 950  ||x0h-x0||=  28.27  rms(x0h)= 1.45  rms(x0)= 2.34
+    [diag] 从加噪起点(x_T←真实窗)50 步 DDIM: 55.52
+gen-only 模式：只产出 checkpoint 与质量日志，不评估分类

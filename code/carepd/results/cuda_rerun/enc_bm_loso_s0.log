@@ -1,0 +1,2 @@
+BMCLab   loso   enc-only(no-diff) 3task sev Acc/F1/k=0.534/0.525/0.300 med Acc/F1/k=0.544/0.579/0.082 feat MAE/rho=0.610/0.433 n=4502
+  saved <repo>\code\carepd\results\enc_only_3task_BMCLab_loso_seed0.npz

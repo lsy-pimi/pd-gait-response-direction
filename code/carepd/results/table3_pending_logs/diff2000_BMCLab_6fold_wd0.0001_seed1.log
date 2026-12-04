@@ -1,0 +1,2 @@
+device cuda diff2000 1
+RESULT diff2000     BMCLab   6fold  seed1 sevF1 0.994 medF1 0.998 rho 0.667 n=4502

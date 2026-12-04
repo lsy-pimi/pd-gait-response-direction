@@ -1,0 +1,26 @@
+# raw and derived data (distributed separately)
+data/
+features/
+body_models/
+*_assets.npz
+
+# model weights and large intermediates
+*.pt
+*.pth
+*.ckpt
+ckpt/
+
+# vendored packages and third-party baseline source trees
+_pkgs/
+_src/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# editors and OS
+.bak
+~$*
+Thumbs.db
+.DS_Store

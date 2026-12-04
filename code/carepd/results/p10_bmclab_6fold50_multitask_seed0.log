@@ -1,0 +1,38 @@
+  fold 1 ep 10/50 loss 1.4700
+  fold 1 ep 20/50 loss 1.1477
+  fold 1 ep 30/50 loss 0.9653
+  fold 1 ep 40/50 loss 1.1035
+  fold 1 ep 50/50 loss 1.0317
+  fold 2 ep 10/50 loss 1.4080
+  fold 2 ep 20/50 loss 0.9904
+  fold 2 ep 30/50 loss 0.9587
+  fold 2 ep 40/50 loss 0.9331
+  fold 2 ep 50/50 loss 0.9278
+  fold 3 ep 10/50 loss 1.2984
+  fold 3 ep 20/50 loss 0.9861
+  fold 3 ep 30/50 loss 0.9443
+  fold 3 ep 40/50 loss 0.9879
+  fold 3 ep 50/50 loss 0.9012
+  fold 4 ep 10/50 loss 1.4002
+  fold 4 ep 20/50 loss 1.1403
+  fold 4 ep 30/50 loss 1.5722
+  fold 4 ep 40/50 loss 0.9309
+  fold 4 ep 50/50 loss 0.8972
+  fold 5 ep 10/50 loss 1.1427
+  fold 5 ep 20/50 loss 1.1057
+  fold 5 ep 30/50 loss 0.9890
+  fold 5 ep 40/50 loss 0.9283
+  fold 5 ep 50/50 loss 0.9306
+  fold 6 ep 10/50 loss 1.3570
+  fold 6 ep 20/50 loss 1.0646
+  fold 6 ep 30/50 loss 0.9775
+  fold 6 ep 40/50 loss 0.9103
+  fold 6 ep 50/50 loss 0.9133
+=== BMCLab 6fold folds=6 ===
+severity_window {'acc': 0.9997778764993336, 'f1': 0.9997686898203905, 'kappa': 0.9996662651024864}
+severity {'acc': 1.0, 'f1': 1.0, 'kappa': 1.0}
+medication_window {'acc': 0.9966681474900044, 'f1': 0.9968507243334033, 'kappa': 0.9933138785979363}
+medication {'acc': 1.0, 'f1': 1.0, 'kappa': 1.0}
+features_window {'mae': 0.30159008502960205, 'rho': 0.6799254320508715}
+saved preds <repo>\code\carepd\results\preds_BMCLab_6fold_seed0.npz
+features {'mae': 0.11972932517528534, 'rho': 0.7717391304347827}

@@ -1,0 +1,10 @@
+  fold 1 ep 10/15 loss 1.4267
+  fold 2 ep 10/15 loss 1.2846
+  fold 3 ep 10/15 loss 1.5108
+  fold 4 ep 10/15 loss 1.3962
+  fold 5 ep 10/15 loss 1.2930
+  fold 6 ep 10/15 loss 1.3841
+=== 3DGait 6fold folds=6 ===
+severity_window {'acc': 0.9614457831325302, 'f1': 0.9584312848383834, 'kappa': 0.9452321730052968}
+severity {'acc': 1.0, 'f1': 1.0, 'kappa': 1.0}
+features_window {'mae': 0.5594444274902344, 'rho': 0.38333539121820503}

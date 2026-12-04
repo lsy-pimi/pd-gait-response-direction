@@ -1,0 +1,2 @@
+device cuda onehot 2
+RESULT onehot       BMCLab   6fold  seed2 sevF1 0.997 medF1 0.994 rho 0.669 n=4502

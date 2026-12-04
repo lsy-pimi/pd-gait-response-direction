@@ -1,0 +1,2 @@
+device cuda mixste PD-GaM 6fold seed 1
+RESULT mixste         PD-GaM   6fold  seed1 sevAcc 0.607 medAcc — n=20130

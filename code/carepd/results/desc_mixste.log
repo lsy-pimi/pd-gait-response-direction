@@ -1,0 +1,8 @@
+device cuda mixste epochs 50
+  mixste BMCLab 6fold fold0 done
+  mixste BMCLab 6fold fold1 done
+  mixste BMCLab 6fold fold2 done
+  mixste BMCLab 6fold fold3 done
+  mixste BMCLab 6fold fold4 done
+  mixste BMCLab 6fold fold5 done
+DESC MixSTE         BMCLab   6fold  n= 4502 MAE 0.564 RHO 0.584 | foldmean MAE 0.549+-0.116 RHO 0.535+-0.048

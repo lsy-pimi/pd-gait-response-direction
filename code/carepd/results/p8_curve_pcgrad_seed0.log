@@ -1,0 +1,64 @@
+  EVAL fold=1 ep=5 sevF1=0.6713 featMAE=0.3042 featRHO=0.5289
+  fold 1 ep 10/30 loss 1.3753
+  EVAL fold=1 ep=10 sevF1=0.7314 featMAE=0.2702 featRHO=0.5598
+  EVAL fold=1 ep=15 sevF1=0.8126 featMAE=0.2741 featRHO=0.5807
+  fold 1 ep 20/30 loss 1.1173
+  EVAL fold=1 ep=20 sevF1=0.8230 featMAE=0.2662 featRHO=0.5856
+  EVAL fold=1 ep=25 sevF1=0.8399 featMAE=0.2735 featRHO=0.5868
+  fold 1 ep 30/30 loss 1.1082
+  EVAL fold=1 ep=30 sevF1=0.8959 featMAE=0.2563 featRHO=0.5834
+  EVAL fold=2 ep=5 sevF1=0.7462 featMAE=0.3335 featRHO=0.6025
+  fold 2 ep 10/30 loss 1.2508
+  EVAL fold=2 ep=10 sevF1=0.8107 featMAE=0.3139 featRHO=0.6133
+  EVAL fold=2 ep=15 sevF1=0.8517 featMAE=0.3228 featRHO=0.6093
+  fold 2 ep 20/30 loss 1.0911
+  EVAL fold=2 ep=20 sevF1=0.8831 featMAE=0.3104 featRHO=0.6118
+  EVAL fold=2 ep=25 sevF1=0.9167 featMAE=0.3029 featRHO=0.6162
+  fold 2 ep 30/30 loss 1.0654
+  EVAL fold=2 ep=30 sevF1=0.6915 featMAE=0.2907 featRHO=0.6223
+  EVAL fold=3 ep=5 sevF1=0.8011 featMAE=0.3384 featRHO=0.6097
+  fold 3 ep 10/30 loss 1.3585
+  EVAL fold=3 ep=10 sevF1=0.8080 featMAE=0.3162 featRHO=0.6263
+  EVAL fold=3 ep=15 sevF1=0.8532 featMAE=0.3190 featRHO=0.6308
+  fold 3 ep 20/30 loss 1.2394
+  EVAL fold=3 ep=20 sevF1=0.8821 featMAE=0.3264 featRHO=0.6269
+  EVAL fold=3 ep=25 sevF1=0.8906 featMAE=0.3078 featRHO=0.6291
+  fold 3 ep 30/30 loss 1.1149
+  EVAL fold=3 ep=30 sevF1=0.9141 featMAE=0.3017 featRHO=0.6334
+  EVAL fold=4 ep=5 sevF1=0.8069 featMAE=0.4016 featRHO=0.5912
+  fold 4 ep 10/30 loss 1.5584
+  EVAL fold=4 ep=10 sevF1=0.7899 featMAE=0.3663 featRHO=0.6173
+  EVAL fold=4 ep=15 sevF1=0.8553 featMAE=0.3453 featRHO=0.6198
+  fold 4 ep 20/30 loss 1.1753
+  EVAL fold=4 ep=20 sevF1=0.8862 featMAE=0.3454 featRHO=0.6170
+  EVAL fold=4 ep=25 sevF1=0.8955 featMAE=0.3373 featRHO=0.6322
+  fold 4 ep 30/30 loss 1.1074
+  EVAL fold=4 ep=30 sevF1=0.8950 featMAE=0.3356 featRHO=0.6387
+  EVAL fold=5 ep=5 sevF1=0.5984 featMAE=0.3652 featRHO=0.6066
+  fold 5 ep 10/30 loss 1.2660
+  EVAL fold=5 ep=10 sevF1=0.8509 featMAE=0.3606 featRHO=0.6263
+  EVAL fold=5 ep=15 sevF1=0.9031 featMAE=0.3301 featRHO=0.6195
+  fold 5 ep 20/30 loss 1.3062
+  EVAL fold=5 ep=20 sevF1=0.9087 featMAE=0.3248 featRHO=0.6293
+  EVAL fold=5 ep=25 sevF1=0.9268 featMAE=0.3225 featRHO=0.6349
+  fold 5 ep 30/30 loss 1.4474
+  EVAL fold=5 ep=30 sevF1=0.9365 featMAE=0.3126 featRHO=0.6351
+  EVAL fold=6 ep=5 sevF1=0.7691 featMAE=0.4263 featRHO=0.5589
+  fold 6 ep 10/30 loss 1.3208
+  EVAL fold=6 ep=10 sevF1=0.6194 featMAE=0.4117 featRHO=0.5792
+  EVAL fold=6 ep=15 sevF1=0.6108 featMAE=0.3890 featRHO=0.5976
+  fold 6 ep 20/30 loss 1.4416
+  EVAL fold=6 ep=20 sevF1=0.6446 featMAE=0.3836 featRHO=0.6000
+  EVAL fold=6 ep=25 sevF1=0.6657 featMAE=0.3701 featRHO=0.6097
+  fold 6 ep 30/30 loss 1.2064
+  EVAL fold=6 ep=30 sevF1=0.6693 featMAE=0.3675 featRHO=0.6066
+=== PD-GaM 6fold folds=6 ===
+severity_window {'acc': 0.9034277198211624, 'f1': 0.9218403479063366, 'kappa': 0.856730374322537}
+severity {'acc': 0.9666666666666667, 'f1': 0.9696342305037957, 'kappa': 0.9494949494949495}
+features_window {'mae': 0.31488722562789917, 'rho': 0.6425179720081363}
+CURVE ep=5 featMAE=0.3661 featRHO=0.6143 sevF1=0.8183 sevKappa=0.6460
+CURVE ep=10 featMAE=0.3450 featRHO=0.6073 sevF1=0.8368 sevKappa=0.6980
+CURVE ep=15 featMAE=0.3342 featRHO=0.6444 sevF1=0.8722 sevKappa=0.7649
+CURVE ep=20 featMAE=0.3306 featRHO=0.6394 sevF1=0.8997 sevKappa=0.8036
+CURVE ep=25 featMAE=0.3226 featRHO=0.6412 sevF1=0.9151 sevKappa=0.8342
+CURVE ep=30 featMAE=0.3149 featRHO=0.6425 sevF1=0.9218 sevKappa=0.8567

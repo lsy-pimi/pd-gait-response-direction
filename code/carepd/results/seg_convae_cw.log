@@ -1,0 +1,26 @@
+train 1253 walks / test 448 walks, L=192
+  seed0 ep10/30 loss 0.8349
+  seed0 ep20/30 loss 0.6843
+  seed0 ep30/30 loss 0.6377
+  seed0 center: macroF1=0.6706 c2=0.400 c3=0.960 | crop5: macroF1=0.6708
+  seed1 ep10/30 loss 0.8508
+  seed1 ep20/30 loss 0.7177
+  seed1 ep30/30 loss 0.6550
+  seed1 center: macroF1=0.6218 c2=0.343 c3=0.897 | crop5: macroF1=0.6448
+  seed2 ep10/30 loss 0.7901
+  seed2 ep20/30 loss 0.6535
+  seed2 ep30/30 loss 0.6605
+  seed2 center: macroF1=0.6322 c2=0.370 c3=0.960 | crop5: macroF1=0.6279
+  seed3 ep10/30 loss 0.7756
+  seed3 ep20/30 loss 0.6730
+  seed3 ep30/30 loss 0.6133
+  seed3 center: macroF1=0.6710 c2=0.424 c3=0.963 | crop5: macroF1=0.6642
+  seed4 ep10/30 loss 0.8028
+  seed4 ep20/30 loss 0.7121
+  seed4 ep30/30 loss 0.6105
+  seed4 center: macroF1=0.6494 c2=0.430 c3=0.963 | crop5: macroF1=0.6478
+
+===== 段级 ConvAutoEnc（作者划分）=====
+center  macroF1=0.6490±0.0199 weighted=0.5920 acc=0.5897 QWK=0.595 c2=0.393 c3=0.948 0-2=0.467
+crop5   macroF1=0.6511±0.0151 weighted=0.5926 acc=0.5902 QWK=0.600 c2=0.395 c3=0.955 0-2=0.467
+saved <repo>\code\carepd\results\seg_convae_cw.json

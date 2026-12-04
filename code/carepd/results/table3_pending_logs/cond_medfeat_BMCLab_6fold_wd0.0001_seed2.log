@@ -1,0 +1,2 @@
+device cuda cond_medfeat 2
+RESULT cond_medfeat BMCLab   6fold  seed2 sevF1 0.997 medF1 0.995 rho 0.649 n=4502

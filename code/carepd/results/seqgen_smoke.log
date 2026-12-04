@@ -1,0 +1,4 @@
+  --- fold 1 (gen) ---
+    ep  2 recon= 101.81 typical=  71.55 NN= 8.34 recon/NN= 12.21 [fail]
+    ep  3 recon= 101.53 typical=  71.08 NN= 8.34 recon/NN= 12.18 [fail]
+gen-only 模式：只产出 checkpoint 与质量日志，不评估分类

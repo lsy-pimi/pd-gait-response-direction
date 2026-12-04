@@ -1,0 +1,29 @@
+  fold 1 ep 10/15 loss 1.1910
+  fold 2 ep 10/15 loss 1.1713
+  fold 3 ep 10/15 loss 1.2034
+  fold 4 ep 10/15 loss 1.5279
+  fold 5 ep 10/15 loss 1.1037
+  fold 6 ep 10/15 loss 0.9882
+  fold 7 ep 10/15 loss 1.1665
+  fold 8 ep 10/15 loss 1.1292
+  fold 9 ep 10/15 loss 1.4175
+  fold 10 ep 10/15 loss 1.2724
+  fold 11 ep 10/15 loss 1.5795
+  fold 12 ep 10/15 loss 1.4593
+  fold 13 ep 10/15 loss 1.2522
+  fold 14 ep 10/15 loss 1.0795
+  fold 15 ep 10/15 loss 1.0308
+  fold 16 ep 10/15 loss 1.2346
+  fold 17 ep 10/15 loss 1.2740
+  fold 18 ep 10/15 loss 1.3515
+  fold 19 ep 10/15 loss 1.2416
+  fold 20 ep 10/15 loss 1.0296
+  fold 21 ep 10/15 loss 1.0176
+  fold 22 ep 10/15 loss 1.0480
+  fold 23 ep 10/15 loss 1.0680
+=== BMCLab loso folds=23 ===
+severity_window {'acc': 0.9888938249666814, 'f1': 0.9888284325508612, 'kappa': 0.9833127788678547}
+severity {'acc': 1.0, 'f1': 1.0, 'kappa': 1.0}
+medication_window {'acc': 0.9664593513993781, 'f1': 0.9687823030804218, 'kappa': 0.9325705235063145}
+medication {'acc': 0.9130434782608695, 'f1': 0.9411764705882353, 'kappa': 0.7766990291262136}
+features_window {'mae': 0.4401465654373169, 'rho': 0.5951648977644453}

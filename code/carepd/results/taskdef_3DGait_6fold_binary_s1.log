@@ -1,0 +1,1 @@
+RESULT 3DGait 6fold binary seed1 ep50 | window F1=0.5806 acc=0.7753 k=0.1653 | subject F1=0.4625 acc=0.6744 k=-0.0599

@@ -1,0 +1,2 @@
+device cuda d32 1
+RESULT d32          BMCLab   6fold  seed1 sevF1 0.995 medF1 0.985 rho 0.614 n=4502

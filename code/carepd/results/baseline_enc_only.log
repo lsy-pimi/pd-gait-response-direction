@@ -1,0 +1,2 @@
+BMCLab   6fold  enc_only_supervised sev win F1 0.573 acc 0.576 κ 0.362
+PD-GaM   6fold  enc_only_supervised sev win F1 0.453 acc 0.600 κ 0.398

@@ -1,0 +1,27 @@
+训练受试者窗口 3771（生成只用这些受试者，测试受试者不参与）
+  train ep 25/50
+  train ep 50/50
+生成池：256 个窗口（双状态受试者 19 中筛出）
+编辑样本检查: x 均值 -0.007±0.009, std 2.350±0.003, 有限值比例 1.0000（真实训练窗 std≈1）
+
+自分类一致性：生成 OFF 被 med head 判 OFF 0.000，生成 ON 判 ON 1.000，均值 0.500
+
+逐特征：真实 OFF−ON 与 生成 OFF−ON（按特征 std 标准化的方向对比）
+  cadence        real=-0.113 gen=-0.069 一致
+  step_len_mean  real=-0.248 gen=-0.145 一致
+  step_len_std   real=+0.001 gen=-30.986 不一致
+  step_w_mean    real=-0.069 gen=-0.080 一致
+  step_w_std     real=-0.005 gen=-0.364 不一致
+  step_time      real=-0.071 gen=+0.026 不一致
+  speed          real=+0.000 gen=-252.139 不一致
+  foot_lift      real=-0.401 gen=+0.053 不一致
+  stoop          real=-0.152 gen=-0.488 一致
+  arm_swing      real=-0.745 gen=+0.098 不一致
+  eMoS_min       real=+0.028 gen=-0.210 不一致
+  eMoS_std       real=+0.070 gen=-0.025 不一致
+  stride_cv      real=+0.000 gen=-998377.800 不一致
+  step_asym      real=-0.100 gen=-0.000 一致
+  head_range     real=-0.053 gen=+0.042 不一致
+方向一致的特征数：5/15（|real|>0.05 的特征）
+
+ON/OFF 生成特征组间平均绝对差 = 0.2658（特征 std 尺度）

@@ -1,0 +1,11 @@
+device cuda gaitformer epochs 50
+Traceback (most recent call last):
+  File "<repo>\code\carepd\desc_bench.py", line 332, in <module>
+    out.append(RUN[a.method](c, p, a.epochs))
+  File "<repo>\code\carepd\desc_bench.py", line 200, in run_gaitformer
+    from models.PoseEncoderDecoder import pose_encoder_gcn, pose_decoder_mlp
+  File "<repo>\code\GaitForeMer-main\models\PoseEncoderDecoder.py", line 37, in <module>
+    import utils.utils as utils
+  File "<repo>\code\GaitForeMer-main\models/..\utils\utils.py", line 33, in <module>
+    import cv2
+ModuleNotFoundError: No module named 'cv2'

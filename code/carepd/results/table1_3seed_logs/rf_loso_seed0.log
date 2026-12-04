@@ -1,0 +1,2 @@
+device cuda rf loso seed 0
+RESULT rf          loso   seed0 sev 0.651/0.649/0.477 med 0.538/0.578/0.070 feat 0.524/0.560 n=4502

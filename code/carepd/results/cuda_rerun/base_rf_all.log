@@ -1,0 +1,36 @@
+BMCLab   6fold  rf     sev win Acc 0.656 F1 0.655 k 0.483 | subj F1 0.736 k 0.606
+BMCLab   loso   rf     sev win Acc 0.651 F1 0.649 k 0.477 | subj F1 0.648 k 0.483
+PD-GaM   6fold  rf     sev win Acc 0.661 F1 0.623 k 0.494 | subj F1 0.836 k 0.745
+PD-GaM   loso   rf     sev win Acc 0.644 F1 0.611 k 0.467 | subj F1 0.771 k 0.645
+3DGait   6fold  rf     sev win Acc 0.445 F1 0.385 k 0.172 | subj F1 0.371 k 0.207
+3DGait   loso   rf     sev win Acc 0.402 F1 0.331 k 0.100 | subj F1 0.272 k 0.093
+BMCLab   6fold  rf     med win Acc 0.592 F1 0.610 k 0.183 | subj F1 0.640 k 0.279
+BMCLab   loso   rf     med win Acc 0.538 F1 0.578 k 0.070 | subj F1 0.615 k 0.173
+BMCLab   6fold  histgb  sev win Acc 0.615 F1 0.612 k 0.422 | subj F1 0.601 k 0.423
+BMCLab   loso   histgb  sev win Acc 0.628 F1 0.623 k 0.440 | subj F1 0.614 k 0.414
+PD-GaM   6fold  histgb  sev win Acc 0.641 F1 0.578 k 0.463 | subj F1 0.865 k 0.796
+PD-GaM   loso   histgb  sev win Acc 0.633 F1 0.602 k 0.450 | subj F1 0.771 k 0.645
+3DGait   6fold  histgb  sev win Acc 0.421 F1 0.367 k 0.153 | subj F1 0.355 k 0.179
+3DGait   loso   histgb  sev win Acc 0.393 F1 0.338 k 0.109 | subj F1 0.291 k 0.122
+BMCLab   6fold  histgb  med win Acc 0.588 F1 0.607 k 0.175 | subj F1 0.560 k 0.118
+BMCLab   loso   histgb  med win Acc 0.521 F1 0.545 k 0.039 | subj F1 0.500 k 0.068
+
+=== 汇总（窗级 F1 / κ） ===
+| Cohort | Protocol | Model | Sev F1 | Sev κ | Med F1 | Med κ |
+|---|---|---|---:|---:|---:|---:|
+| BMCLab | 6fold | RF | 0.655 | 0.483 | — | — |
+| BMCLab | loso | RF | 0.649 | 0.477 | — | — |
+| PD-GaM | 6fold | RF | 0.623 | 0.494 | — | — |
+| PD-GaM | loso | RF | 0.611 | 0.467 | — | — |
+| 3DGait | 6fold | RF | 0.385 | 0.172 | — | — |
+| 3DGait | loso | RF | 0.331 | 0.100 | — | — |
+| BMCLab | 6fold | RF | — | — | 0.610 | 0.183 |
+| BMCLab | loso | RF | — | — | 0.578 | 0.070 |
+| BMCLab | 6fold | HISTGB | 0.612 | 0.422 | — | — |
+| BMCLab | loso | HISTGB | 0.623 | 0.440 | — | — |
+| PD-GaM | 6fold | HISTGB | 0.578 | 0.463 | — | — |
+| PD-GaM | loso | HISTGB | 0.602 | 0.450 | — | — |
+| 3DGait | 6fold | HISTGB | 0.367 | 0.153 | — | — |
+| 3DGait | loso | HISTGB | 0.338 | 0.109 | — | — |
+| BMCLab | 6fold | HISTGB | — | — | 0.607 | 0.175 |
+| BMCLab | loso | HISTGB | — | — | 0.545 | 0.039 |

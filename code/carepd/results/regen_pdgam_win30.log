@@ -1,0 +1,10 @@
+=== PD-GaM: WIN=30 HOP=15 dev=cuda ===
+WARNING: You are using a SMPL model, with only 10 shape coefficients.
+PD-GaM windows 20130 -> <repo>\data\CARE-PD\processed\PD-GaM.npz
+   severity {0: 6828, 1: 7516, 2: 5426, 3: 360}
+   medication {-1: 20130}
+   fo {-1: 20130}
+windows 20130 shape (20130, 30, 17, 3)
+severity [6828 7516 5426  360]
+subjects 30
+ALL DONE

@@ -1,0 +1,2 @@
+device cuda win60 0
+RESULT win60        BMCLab   6fold  seed0 sevF1 1.000 medF1 0.998 rho 0.693 n=2944

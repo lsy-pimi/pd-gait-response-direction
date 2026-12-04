@@ -1,0 +1,35 @@
+  fold 1 ep 10/50 loss 1.0637
+  fold 1 ep 20/50 loss 0.8127
+  fold 1 ep 30/50 loss 0.9028
+  fold 1 ep 40/50 loss 0.7994
+  fold 1 ep 50/50 loss 0.9306
+  fold 2 ep 10/50 loss 1.0129
+  fold 2 ep 20/50 loss 0.9114
+  fold 2 ep 30/50 loss 0.9336
+  fold 2 ep 40/50 loss 0.8802
+  fold 2 ep 50/50 loss 0.8766
+  fold 3 ep 10/50 loss 1.0684
+  fold 3 ep 20/50 loss 0.9079
+  fold 3 ep 30/50 loss 0.8904
+  fold 3 ep 40/50 loss 0.8846
+  fold 3 ep 50/50 loss 0.8400
+  fold 4 ep 10/50 loss 1.0585
+  fold 4 ep 20/50 loss 1.0207
+  fold 4 ep 30/50 loss 0.8893
+  fold 4 ep 40/50 loss 0.8847
+  fold 4 ep 50/50 loss 0.8856
+  fold 5 ep 10/50 loss 0.9123
+  fold 5 ep 20/50 loss 0.9768
+  fold 5 ep 30/50 loss 1.0216
+  fold 5 ep 40/50 loss 0.9287
+  fold 5 ep 50/50 loss 0.9204
+  fold 6 ep 10/50 loss 0.8511
+  fold 6 ep 20/50 loss 0.8031
+  fold 6 ep 30/50 loss 0.8563
+  fold 6 ep 40/50 loss 0.8463
+  fold 6 ep 50/50 loss 0.9657
+=== PD-GaM 6fold folds=6 | bal=False ord=True enc=base ===
+severity_window {'acc': 0.5983109786388475, 'f1': 0.5296765732536971, 'kappa': 0.3976436487732169}
+severity {'acc': 0.8, 'f1': 0.7886002886002886, 'kappa': 0.6938775510204083}
+features_window {'mae': 0.3412596881389618, 'rho': 0.5994420518214469}
+saved preds <repo>\code\carepd\results\preds_PD-GaM_6fold_seed2_ord3.npz

@@ -1,0 +1,140 @@
+device cuda gaitformer 6fold seed 2
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  pretrained loaded: 148 tensors, missing 3, unexpected 0
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  pretrained loaded: 148 tensors, missing 3, unexpected 0
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  pretrained loaded: 148 tensors, missing 3, unexpected 0
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  pretrained loaded: 148 tensors, missing 3, unexpected 0
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  pretrained loaded: 148 tensors, missing 3, unexpected 0
+[INFO] (SimpleEncoder) Hidden dimension: 512!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (SimpleEncoder) GCN has 923396 params!
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (xavier_init) Initializing layer Linear
+[INFO] (PoseTransformer) Transformer has 5009408 parameters!
+[INFO] (PoseTransformer) Init query embedding!
+  pretrained loaded: 148 tensors, missing 3, unexpected 0
+RESULT gaitformer  6fold  seed2 sev 0.584/0.557/0.373 med 0.531/0.537/0.064 feat 0.473/0.547 n=4502

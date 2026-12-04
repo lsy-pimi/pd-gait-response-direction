@@ -1,0 +1,5 @@
+LODO   enc        BMCLab=0.099 PD-GaM=0.498 3DGait=0.244 T-SDU-PD=0.248  mean=0.272
+LODO   hand15     BMCLab=0.491 PD-GaM=0.486 3DGait=0.107 T-SDU-PD=0.354  mean=0.359
+BM->X  enc        PD-GaM=0.136 3DGait=0.150 T-SDU-PD=0.147  mean=0.145
+BM->X  hand15     PD-GaM=0.470 3DGait=0.137 T-SDU-PD=0.375  mean=0.327
+saved <repo>\code\carepd\results\lodo_probe.json

@@ -1,0 +1,3 @@
+BMCLab   loso   DiffuseGaitNet(strict,binary) F1 0.694 Acc 0.744 n=4502
+PD-GaM   6fold  DiffuseGaitNet(strict,binary) F1 0.750 Acc 0.778 n=20130
+3DGait   6fold  DiffuseGaitNet(strict,binary) F1 0.622 Acc 0.792 n=1660

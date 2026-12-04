@@ -1,0 +1,18 @@
+  fold 1 ep 10/20 loss 1.2287
+  fold 1 ep 20/20 loss 1.0559
+  fold 2 ep 10/20 loss 1.2889
+  fold 2 ep 20/20 loss 0.9191
+  fold 3 ep 10/20 loss 0.9943
+  fold 3 ep 20/20 loss 1.1271
+  fold 4 ep 10/20 loss 1.0268
+  fold 4 ep 20/20 loss 1.0259
+  fold 5 ep 10/20 loss 1.2514
+  fold 5 ep 20/20 loss 1.0573
+  fold 6 ep 10/20 loss 1.2299
+  fold 6 ep 20/20 loss 1.7013
+=== BMCLab 6fold folds=6 ===
+severity_window {'acc': 0.9846734784540204, 'f1': 0.984457514812882, 'kappa': 0.9769725822668024}
+severity {'acc': 0.9130434782608695, 'f1': 0.8952380952380953, 'kappa': 0.8643067846607669}
+medication_window {'acc': 0.9684584629053754, 'f1': 0.9701429772918418, 'kappa': 0.9367155947645569}
+medication {'acc': 0.8695652173913043, 'f1': 0.9032258064516129, 'kappa': 0.703862660944206}
+features_window {'mae': 0.43068718910217285, 'rho': 0.5647085415439344}

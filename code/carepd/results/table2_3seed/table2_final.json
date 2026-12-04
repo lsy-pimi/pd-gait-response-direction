@@ -1,0 +1,674 @@
+{
+  "rf_6fold": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.6557085739671257,
+        0.655264326965793,
+        0.657041314971124
+      ],
+      "display": "0.656±0.001",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.5921812527765438,
+        0.5997334517992003,
+        0.5892936472678809
+      ],
+      "display": "0.594±0.004",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        0.6614505712866369,
+        0.6593144560357675,
+        0.6616989567809239
+      ],
+      "display": "0.661±0.001",
+      "n": 3
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        0.44518072289156624,
+        0.4397590361445783,
+        0.4530120481927711
+      ],
+      "display": "0.446±0.005",
+      "n": 3
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "mixste_6fold": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.5621945801865837,
+        0.6050644158151932,
+        0.6072856508218569
+      ],
+      "display": "0.592±0.021",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.5082185695246557,
+        0.5242114615726344,
+        0.5517547756552643
+      ],
+      "display": "0.528±0.018",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        0.6077496274217585,
+        0.6073522106308992,
+        null
+      ],
+      "display": "0.608±0.000",
+      "n": 2
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "gaitformer_6fold": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.6083962683251888,
+        0.5666370501999112,
+        0.5835184362505553
+      ],
+      "display": "0.586±0.017",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.5115504220346513,
+        0.5246557085739671,
+        0.5310972900932919
+      ],
+      "display": "0.522±0.008",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        0.62,
+        null,
+        null
+      ],
+      "display": "0.620",
+      "n": 1
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        0.349,
+        null,
+        null
+      ],
+      "display": "0.349",
+      "n": 1
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "diffusegaitnet_6fold": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.826,
+        null,
+        null
+      ],
+      "display": "0.826",
+      "n": 1
+    },
+    "med_BMCLab": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        0.778,
+        null,
+        null
+      ],
+      "display": "0.778",
+      "n": 1
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        0.792,
+        null,
+        null
+      ],
+      "display": "0.792",
+      "n": 1
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "enc_6fold": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.5759662372278987,
+        0.573745002221235,
+        0.6337183474011551
+      ],
+      "display": "0.594±0.028",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.549755664149267,
+        0.5008884940026654,
+        0.5655264326965793
+      ],
+      "display": "0.539±0.028",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "ours_6fold": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.9997778764993336,
+        0.9931141714793426,
+        0.9835628609506886
+      ],
+      "display": "0.992±0.007",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.9966681474900044,
+        0.992225677476677,
+        0.9866725899600177
+      ],
+      "display": "0.992±0.004",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        0.9488822652757078,
+        0.9556383507203179,
+        0.9571783407848982
+      ],
+      "display": "0.954±0.004",
+      "n": 3
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        0.9987951807228915,
+        0.9957831325301205,
+        0.9921686746987952
+      ],
+      "display": "0.996±0.003",
+      "n": 3
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "rf_loso": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.6510439804531319,
+        0.6477121279431364,
+        0.6505997334517992
+      ],
+      "display": "0.650±0.001",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.5384273656152821,
+        0.5395379831186139,
+        0.5357618836072856
+      ],
+      "display": "0.538±0.002",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        0.6438152011922503,
+        0.6431693989071038,
+        0.6455042225534029
+      ],
+      "display": "0.644±0.001",
+      "n": 3
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        0.40240963855421685,
+        0.4078313253012048,
+        0.40481927710843374
+      ],
+      "display": "0.405±0.002",
+      "n": 3
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "mixste_loso": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.5666370501999112,
+        0.5610839626832519,
+        0.5457574411372723
+      ],
+      "display": "0.558±0.009",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.5346512661039537,
+        0.5244335850733007,
+        0.5510884051532652
+      ],
+      "display": "0.537±0.011",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "gaitformer_loso": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.6057307863171923,
+        0.5517547756552643,
+        0.5881830297645491
+      ],
+      "display": "0.582±0.022",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.5673034207019103,
+        0.5459795646379387,
+        0.549755664149267
+      ],
+      "display": "0.554±0.009",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "diffusegaitnet_loso": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.744,
+        null,
+        null
+      ],
+      "display": "0.744",
+      "n": 1
+    },
+    "med_BMCLab": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "enc_loso": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.5335406486006219,
+        0.5417592181252776,
+        0.5841848067525545
+      ],
+      "display": "0.553±0.022",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.5439804531319413,
+        0.5848511772545535,
+        0.5604175921812528
+      ],
+      "display": "0.563±0.017",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  },
+  "ours_loso": {
+    "sev_BMCLab": {
+      "seeds": [
+        0.995779653487339,
+        0.9975566414926699,
+        0.9984451354953354
+      ],
+      "display": "0.997±0.001",
+      "n": 3
+    },
+    "med_BMCLab": {
+      "seeds": [
+        0.9968902709906708,
+        0.9951132829853399,
+        0.9882274544646824
+      ],
+      "display": "0.993±0.004",
+      "n": 3
+    },
+    "sev_PD-GaM": {
+      "seeds": [
+        0.9524093392945852,
+        0.9524093392945852,
+        0.9524093392945852
+      ],
+      "display": "0.952±0.000",
+      "n": 3
+    },
+    "med_PD-GaM": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    },
+    "sev_3DGait": {
+      "seeds": [
+        0.9939759036144579,
+        0.9939759036144579,
+        0.9939759036144579
+      ],
+      "display": "0.994±0.000",
+      "n": 3
+    },
+    "med_3DGait": {
+      "seeds": [
+        null,
+        null,
+        null
+      ],
+      "display": "—",
+      "n": 0
+    }
+  }
+}

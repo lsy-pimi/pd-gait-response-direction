@@ -1,0 +1,46 @@
+  fold 1 ep 10/50 loss 1.2477
+  fold 1 ep 20/50 loss 1.2432
+  fold 1 ep 30/50 loss 1.0513
+  fold 1 ep 40/50 loss 1.0304
+  fold 1 ep 50/50 loss 0.9604
+
+===== seed 0 =====
+window     n= 5872 acc=0.5307 macroF1=0.5476 weightedF1=0.5303 QWK=0.5352 macroF1(0-2)=0.4037
+           per-class F1: c0=0.577(n=1589) c1=0.481(n=2267) c2=0.546(n=1879) c3=0.586(n=137)
+walk_vote  n=  448 acc=0.5737 macroF1=0.5664 weightedF1=0.5715 QWK=0.5952 macroF1(0-2)=0.5508
+           per-class F1: c0=0.689(n=174) c1=0.522(n=177) c2=0.423(n=84) c3=0.632(n=13)
+walk_mean  n=  448 acc=0.5781 macroF1=0.5710 weightedF1=0.5773 QWK=0.6141 macroF1(0-2)=0.5572
+           per-class F1: c0=0.701(n=174) c1=0.522(n=177) c2=0.429(n=84) c3=0.632(n=13)
+  fold 1 ep 10/50 loss 1.2609
+  fold 1 ep 20/50 loss 1.0286
+  fold 1 ep 30/50 loss 1.2453
+  fold 1 ep 40/50 loss 0.9868
+  fold 1 ep 50/50 loss 0.9158
+
+===== seed 1 =====
+window     n= 5872 acc=0.5295 macroF1=0.5735 weightedF1=0.5290 QWK=0.4815 macroF1(0-2)=0.3967
+           per-class F1: c0=0.551(n=1589) c1=0.514(n=2267) c2=0.514(n=1879) c3=0.714(n=137)
+walk_vote  n=  448 acc=0.5938 macroF1=0.5967 weightedF1=0.5901 QWK=0.6156 macroF1(0-2)=0.4180
+           per-class F1: c0=0.710(n=174) c1=0.555(n=177) c2=0.395(n=84) c3=0.727(n=13)
+walk_mean  n=  448 acc=0.6004 macroF1=0.6048 weightedF1=0.5983 QWK=0.6252 macroF1(0-2)=0.4262
+           per-class F1: c0=0.711(n=174) c1=0.565(n=177) c2=0.416(n=84) c3=0.727(n=13)
+  fold 1 ep 10/50 loss 1.2570
+  fold 1 ep 20/50 loss 1.0747
+  fold 1 ep 30/50 loss 1.0262
+  fold 1 ep 40/50 loss 0.9036
+  fold 1 ep 50/50 loss 1.0529
+
+===== seed 2 =====
+window     n= 5872 acc=0.5341 macroF1=0.5223 weightedF1=0.5291 QWK=0.4978 macroF1(0-2)=0.4020
+           per-class F1: c0=0.588(n=1589) c1=0.537(n=2267) c2=0.473(n=1879) c3=0.491(n=137)
+walk_vote  n=  448 acc=0.6049 macroF1=0.5847 weightedF1=0.5963 QWK=0.6034 macroF1(0-2)=0.4217
+           per-class F1: c0=0.722(n=174) c1=0.571(n=177) c2=0.380(n=84) c3=0.667(n=13)
+walk_mean  n=  448 acc=0.6094 macroF1=0.5884 weightedF1=0.6014 QWK=0.6166 macroF1(0-2)=0.4254
+           per-class F1: c0=0.736(n=174) c1=0.568(n=177) c2=0.383(n=84) c3=0.667(n=13)
+
+===== 汇总（3 seed 均值 ± SD）=====
+window     macroF1=0.5478±0.0209  weightedF1=0.5295  acc=0.5314  QWK=0.505  c3F1=0.597
+walk_vote  macroF1=0.5826±0.0124  weightedF1=0.5860  acc=0.5908  QWK=0.605  c3F1=0.675
+walk_mean  macroF1=0.5880±0.0138  weightedF1=0.5923  acc=0.5960  QWK=0.619  c3F1=0.675
+
+saved <repo>\code\carepd\results\g1_authors_check.json

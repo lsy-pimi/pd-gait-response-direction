@@ -1,0 +1,29 @@
+TOTAL JOBS 70
+[SKIP] rf_PD-GaM_6fold_seed0
+[RUN ] rf_PD-GaM_6fold_seed1 -> <repo>\code\carepd\results\table2_3seed_logs\rf_PD-GaM_6fold_seed1.log
+[DONE] rf_PD-GaM_6fold_seed1 exit=0 8s
+[RUN ] rf_PD-GaM_6fold_seed2 -> <repo>\code\carepd\results\table2_3seed_logs\rf_PD-GaM_6fold_seed2.log
+[DONE] rf_PD-GaM_6fold_seed2 exit=0 8s
+[RUN ] rf_PD-GaM_loso_seed0 -> <repo>\code\carepd\results\table2_3seed_logs\rf_PD-GaM_loso_seed0.log
+[DONE] rf_PD-GaM_loso_seed0 exit=0 31s
+[RUN ] rf_PD-GaM_loso_seed1 -> <repo>\code\carepd\results\table2_3seed_logs\rf_PD-GaM_loso_seed1.log
+[DONE] rf_PD-GaM_loso_seed1 exit=0 31s
+[RUN ] rf_PD-GaM_loso_seed2 -> <repo>\code\carepd\results\table2_3seed_logs\rf_PD-GaM_loso_seed2.log
+[DONE] rf_PD-GaM_loso_seed2 exit=0 31s
+[RUN ] rf_3DGait_6fold_seed0 -> <repo>\code\carepd\results\table2_3seed_logs\rf_3DGait_6fold_seed0.log
+[DONE] rf_3DGait_6fold_seed0 exit=0 5s
+[RUN ] rf_3DGait_6fold_seed1 -> <repo>\code\carepd\results\table2_3seed_logs\rf_3DGait_6fold_seed1.log
+[DONE] rf_3DGait_6fold_seed1 exit=0 5s
+[RUN ] rf_3DGait_6fold_seed2 -> <repo>\code\carepd\results\table2_3seed_logs\rf_3DGait_6fold_seed2.log
+[DONE] rf_3DGait_6fold_seed2 exit=0 5s
+[RUN ] rf_3DGait_loso_seed0 -> <repo>\code\carepd\results\table2_3seed_logs\rf_3DGait_loso_seed0.log
+[DONE] rf_3DGait_loso_seed0 exit=0 19s
+[RUN ] rf_3DGait_loso_seed1 -> <repo>\code\carepd\results\table2_3seed_logs\rf_3DGait_loso_seed1.log
+[DONE] rf_3DGait_loso_seed1 exit=0 19s
+[RUN ] rf_3DGait_loso_seed2 -> <repo>\code\carepd\results\table2_3seed_logs\rf_3DGait_loso_seed2.log
+[DONE] rf_3DGait_loso_seed2 exit=0 19s
+[RUN ] mixste_PD-GaM_6fold_seed0 -> <repo>\code\carepd\results\table2_3seed_logs\mixste_PD-GaM_6fold_seed0.log
+[DONE] mixste_PD-GaM_6fold_seed0 exit=0 2025s
+[RUN ] mixste_PD-GaM_6fold_seed1 -> <repo>\code\carepd\results\table2_3seed_logs\mixste_PD-GaM_6fold_seed1.log
+[DONE] mixste_PD-GaM_6fold_seed1 exit=0 2015s
+[RUN ] mixste_PD-GaM_6fold_seed2 -> <repo>\code\carepd\results\table2_3seed_logs\mixste_PD-GaM_6fold_seed2.log
