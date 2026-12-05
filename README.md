@@ -20,9 +20,14 @@ code/carepd/                 analysis pipeline (Python)
   make_*.py, run_gp_fig*.py, gen_fig*.py                      earlier figure versions and figure numbers
   results/                   result files, run logs and the retraction list (see below)
   README_legacy.md           original working notes (Chinese)
-code/figures/                scripts for the final figures of the manuscript
-  make_fig1_overview.py, make_fig2_concept_direction.py, make_fig3_direction.py, make_fig4_7.py, make_figH1_boundaries.py
-figures/                     final figures as published (Fig. 1-7, Supplementary Fig. H1)
+code/figures/                figure scripts
+  make_fig1_overview.py, make_fig2_concept_direction.py, make_fig3_direction.py   the submitted Fig. 1-3
+  make_fig4_7.py             earlier 4-figure composite (Fig. 4-7 of the previous layout); the submitted
+                             Fig. 4 re-arranges its responsiveness and robustness panels
+  make_figH1_boundaries.py   earlier Supplementary Fig. H1, kept for audit (that section is no longer
+                             part of the Supplementary Material)
+figures/                     the four figures as submitted (Fig. 1-4)
+  previous_layout/           Fig. 5-7 and Supplementary Fig. H1 of the earlier 7-figure layout, kept for audit
 splits/                      subject-level split files (fold -> train/eval subject IDs)
   UPDRS_Datasets/            BMCLab, PD-GaM, 3DGait, T-SDU-PD (official folds and the fixed folds used)
   Other_Datasets/            DNE, E-LC, KUL-DT-T, T-LTC, T-SDU
@@ -49,18 +54,19 @@ Analysis code was run with Python 3.11 on a single NVIDIA GPU (CUDA 12.4); see `
 - Run logs under `code/carepd/results` were sanitised for release: machine-specific absolute paths appear as `<repo>`, `<local>` and `<python-env>`.
 - Most docstrings and log messages are in Chinese.
 
-To regenerate the final figures from the committed result files:
+To regenerate the figures from the committed result files:
 
 ```bash
 cd code/figures
-python make_fig1_overview.py .png .svg .pdf          # Fig. 1 (schematic, no data needed)
-python make_fig2_concept_direction.py .png .svg      # Fig. 2 (schematic)
-python make_fig3_direction.py .png .svg              # Fig. 3
-python make_fig4_7.py .png .svg .pdf                 # Fig. 4-7 (reads code/carepd/results/*.json)
-python make_figH1_boundaries.py                      # Supplementary Fig. H1
+python make_fig1_overview.py ../figures/Fig1.png .svg .pdf   # Fig. 1 (schematic, no data needed)
+python make_fig2_concept_direction.py ../figures/Fig2.png .svg   # Fig. 2 (schematic)
+python make_fig3_direction.py ../figures/Fig3.png .svg           # Fig. 3
+python make_fig4_7.py .png .svg .pdf   # earlier layout: writes fig4_reliability ... fig7_supplement
 ```
 
-Outputs are written next to the scripts.
+`make_fig4_7.py` reproduces the panels of the earlier Fig. 4-7; the submitted Fig. 4 uses the
+same numbers (read from `code/carepd/results/*.json`) in a two-row layout. The files in
+`figures/` are the versions embedded in the submitted manuscript.
 
 ## Data
 
