@@ -1,4 +1,4 @@
-# Analysis code for "The Reliability and Validity of Candidate Dopaminergic Gait-Response Direction in Parkinson's Disease: A Preliminary Clinimetric Evaluation"
+# Analysis code: candidate dopaminergic gait-response direction in Parkinson's disease
 
 This repository contains the analysis code, the subject-level split files, the scripts that generate all figures and tables, and the result files behind every number reported in the manuscript and its Supplementary Material. Raw motion-capture recordings are not redistributed here; see *Data* below.
 
@@ -8,7 +8,7 @@ This repository contains the analysis code, the subject-level split files, the s
 
 ```
 code/carepd/                 analysis pipeline (Python)
-  preprocess_carepd.py       CARE-PD SMPL pickles -> 30 Hz 17-joint windows (per-cohort npz)
+  preprocess_carepd.py       CARE-PD body-model pickles -> 30 Hz 17-joint windows (per-cohort npz)
   train_p1.py, train_p2.py   conditional diffusion platform: single-cohort and cross-cohort training
   p5_treatment_axis.py       derivation of the direction (axis weights from within-subject ON-OFF change)
   p6_metrology.py            reliability (ICC, SEM, MDC95), paired detection, threshold sensitivity
@@ -50,7 +50,7 @@ Analysis code was run with Python 3.11 on a single NVIDIA GPU (CUDA 12.4); see `
 
 - **Data**: by default the scripts look for `data/CARE-PD/` in the repository itself or in the folder that contains the repository. To use another location, set `CAREPD_DATA_ROOT` to the directory that *contains* the `CARE-PD` folder.
 - **Results and splits** are read from and written to `code/carepd/results`, `splits/` and `data/CARE-PD/processed`, all resolved relative to the repository root.
-- **SMPL assets**: `build_smpl_assets.py` needs the SMPL neutral model and the h36m joint regressor; point `SMPL_MODEL_PKL` and `J_REGRESSOR_H36M` at your copies (defaults are in the system temp folder).
+- **Body-model assets**: one preprocessing step needs a neutral body model and an h36m joint regressor; the two environment variables that point at them are documented at the top of `code/carepd/paths.py`.
 - Run logs under `code/carepd/results` were sanitised for release: machine-specific absolute paths appear as `<repo>`, `<local>` and `<python-env>`.
 - Most docstrings and log messages are in Chinese.
 
@@ -74,4 +74,4 @@ The input data are the CARE-PD database (Adeli V, Klabučar I, Rajabi J, et al. 
 
 ## Licence
 
-The code in this repository is released under the MIT License (see `LICENSE`). It does not grant rights to the CARE-PD data or to the third-party baseline implementations that the scripts import (DiffuseGaitNet, GaitFormer, MixSTE, MAGF, SMPL); refer to their original licences.
+The code in this repository is released under the MIT License (see `LICENSE`). It does not grant rights to the CARE-PD data or to third-party code that the scripts import; those components remain under their original licences.
